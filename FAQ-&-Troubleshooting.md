@@ -1,5 +1,3 @@
-# FAQ & Troubleshooting
-
 ### Do I need to download the files?
 
 No. Kometa fetches them over HTTPS every run. Put the raw URL in `text_file:` and you're done — see [Getting Started](Getting-Started).
