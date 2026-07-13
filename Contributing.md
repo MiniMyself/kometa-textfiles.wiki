@@ -22,7 +22,7 @@ A link to the source you're following is far more persuasive than a bare list, a
 
 ## Credits
 
-- [Kometa](https://github.com/Kometa-Team/Kometa) the tool that makes this possible
+- [Kometa](https://kometa.wiki) the tool that makes this possible
 - Ordering references come from community-maintained watch orders and franchise wikis. The specific source used for each list is credited in a comment at the top of the corresponding `.txt` file.
 
 ## License
