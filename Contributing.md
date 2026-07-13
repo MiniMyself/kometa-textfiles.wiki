@@ -1,0 +1,32 @@
+# Contributing
+
+Corrections, missing episodes, ordering fixes and brand-new franchises are all welcome.
+
+## Two ways to contribute
+
+1. **Open an [issue](https://github.com/MiniMyself/kometa-textfiles/issues)** describing the change or the new franchise. Best if you've spotted a problem but don't want to edit files yourself.
+2. **Open a pull request.** Fork the repo, edit or add the `.txt` file, and submit it. Best if you already know exactly what the fix is.
+
+## Conventions for a new franchise
+
+- Name the file after the franchise (e.g. `Arrowverse.txt`)
+- Use TVDb IDs, via `tvdb_episode:`
+- Start the file with the standard header comments: `# Last updated:`, `# Scope:`, and the ordering source
+- Add a trailing comment on every line with the show, season/episode and title, so the list stays reviewable
+- One item per line, in viewing order
+
+See [File Format](File-Format) for the syntax, and any existing file for a working example.
+
+## A note on ordering disputes
+
+Crossover-heavy franchises have no single "official" order, and reasonable people place episodes differently. If you're proposing a re-order, say **why**.
+A link to the source you're following is far more persuasive than a bare list, and it can be recorded in the file's header for whoever comes next.
+
+## Credits
+
+- [Kometa](https://github.com/Kometa-Team/Kometa) the tool that makes this possible
+- Ordering references come from community-maintained watch orders and franchise wikis. The specific source used for each list is credited in a comment at the top of the corresponding `.txt` file.
+
+## License
+
+Released under the [MIT License](https://github.com/MiniMyself/kometa-textfiles/blob/main/LICENSE).
