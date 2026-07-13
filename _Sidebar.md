@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [File Format](File-Format)
-- [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
+- [FAQ & Troubleshooting](FAQ-&-Troubleshooting)
 - [Contributing](Contributing)
 
 **Collection files**
