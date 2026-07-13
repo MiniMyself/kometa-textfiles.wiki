@@ -6,7 +6,7 @@ Documentation for the `.txt` collection lists in [this repository](https://githu
 
 - **[Getting Started](Getting-Started)** - requirements, `config.yml`, the collection file, and the template explained setting by setting
 - **[File Format](File-Format)** - what each line in a `.txt` file means, and why the order matters
-- **[FAQ & Troubleshooting](FAQ-and-Troubleshooting)** - missing episodes, wrong order, nothing showing up at all
+- **[FAQ & Troubleshooting](FAQ-&-Troubleshooting)** - missing episodes, wrong order, nothing showing up at all
 
 ## The lists
 
