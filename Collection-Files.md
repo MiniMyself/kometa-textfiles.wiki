@@ -1,5 +1,3 @@
-# Collection Files
-
 Every file in the repository, what it's for, and how to reference it.
 
 ## The collection lists
