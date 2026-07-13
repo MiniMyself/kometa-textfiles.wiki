@@ -1,0 +1,16 @@
+### Kometa Text Files
+
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [File Format](File-Format)
+- [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
+- [Contributing](Contributing)
+
+**Collection files**
+
+- [All files](Collection-Files)
+- [Arrowverse](Arrowverse)
+- [CSIVerse](CSIVerse)
+- [FBI](FBI)
+- [NCISVerse](NCISVerse)
+- [OneChicago](OneChicago)
