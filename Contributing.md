@@ -1,5 +1,3 @@
-# Contributing
-
 Corrections, missing episodes, ordering fixes and brand-new franchises are all welcome.
 
 ## Two ways to contribute
