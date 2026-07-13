@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Requirements
 
 - A working [Kometa](https://kometa.wiki) installation
