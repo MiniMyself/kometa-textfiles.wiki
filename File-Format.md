@@ -1,5 +1,3 @@
-# File Format
-
 Every `.txt` file in this repo is a plain text list, one item per line, using [Kometa's text file syntax](https://kometa.wiki/en/latest/files/builders/textfile/text-file/).
 
 ```
