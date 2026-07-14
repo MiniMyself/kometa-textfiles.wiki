@@ -9,6 +9,7 @@
 **Collection files**
 
 - [All files](Collection-Files)
+- [Archieverse](Archieverse)
 - [Arrowverse](Arrowverse)
 - [CSIVerse](CSIVerse)
 - [FBI](FBI)
