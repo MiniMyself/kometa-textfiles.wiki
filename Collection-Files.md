@@ -11,6 +11,7 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `FBI.txt` | Dick Wolf's FBI franchise | [FBI](FBI) |
 | `NCISVerse.txt` | The NCIS franchise | [NCISVerse](NCISVerse) |
 | `OneChicago.txt` | The One Chicago franchise | [OneChicago](OneChicago) |
+| `TheWalkingDeadUniverse.txt` | The Walking Dead franchise | [TheWalkingDeadUniverse](TheWalkingDeadUniverse) |
 
 All of them share the same structure — see [File Format](File-Format).
 
@@ -24,4 +25,5 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/CS
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/FBI.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/NCISVerse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/OneChicago.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/TheWalkingDeadUniverse.txt
 ```
