@@ -13,13 +13,14 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `OneChicago.txt` | The One Chicago franchise | [OneChicago](OneChicago) |
 | `TheWalkingDeadUniverse.txt` | The Walking Dead franchise | [TheWalkingDeadUniverse](TheWalkingDeadUniverse) |
 
-All of them share the same structure — see [File Format](File-Format).
+All of them share the same structure. See [File Format](File-Format).
 
 ## Raw URLs
 
 These are the URLs you put in `text_file:`. The pattern is always the same, so a new franchise only ever means swapping the filename:
 
 ```
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Archieverse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Arrowverse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/CSIVerse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/FBI.txt
