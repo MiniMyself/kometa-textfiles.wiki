@@ -6,7 +6,7 @@
 - [FAQ & Troubleshooting](FAQ-&-Troubleshooting)
 - [Contributing](Contributing)
 
-**Collection files**
+**Episode Collections**
 
 - [All files](Collection-Files)
 - [Archieverse](Archieverse)
@@ -15,4 +15,5 @@
 - [FBI](FBI)
 - [NCISVerse](NCISVerse)
 - [OneChicago](OneChicago)
+- [TheRookie](TheRookie)
 - [TheWalkingDeadUniverse](TheWalkingDeadUniverse)
