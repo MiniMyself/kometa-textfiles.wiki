@@ -57,9 +57,9 @@ In the same file:
 ```yaml
 collections:
   Arrowverse:
-    template: {name: TV Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Arrowverse.txt}
+    template: {name: TV Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Arrowverse.txt}
   FBI:
-    template: {name: TV Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/FBI.txt}
+    template: {name: TV Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt}
 ```
 
 Adding another franchise is a one-liner: copy a block, change the collection name and the filename in the URL. The raw URL for every file is listed on [Collection Files](Collection-Files).
