@@ -44,7 +44,7 @@ Each spin-off was introduced from inside an existing show before launching:
 ## Raw URL
 
 ```
-https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/OneChicago.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/OneChicago.txt
 ```
 
 ## Example
@@ -52,7 +52,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/On
 ```yaml
 collections:
   One Chicago:
-    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/OneChicago.txt
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/OneChicago.txt
     collection_order: custom
     builder_level: episode
     collection_mode: hide
@@ -64,4 +64,4 @@ If you're adding several of these lists, a shared template saves repeating those
 
 Episodes you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
-[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/OneChicago.txt)
+[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/episode-collections/OneChicago.txt)
