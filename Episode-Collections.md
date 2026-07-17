@@ -13,6 +13,7 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `NCISVerse.txt` | The NCIS franchise | [NCISVerse](NCISVerse) |
 | `OneChicago.txt` | The One Chicago franchise | [One Chicago](One-Chicago) |
 | `TheRookie.txt` | The Rookie franchise | [The Rookie](The-Rookie) |
+| `TheVampireDiariesUniverse.txt` | Julie Plec's vampire universe | [The Vampire Diaries Universe](The-Vampire-Diaries-Universe) |
 | `TheWalkingDeadUniverse.txt` | The Walking Dead universe | [The Walking Dead Universe](The-Walking-Dead-Universe) |
 
 All of them share the same structure. See [File Format](File-Format).
@@ -28,5 +29,6 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/NCISVerse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/OneChicago.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/TheVampireDiariesUniverse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/TheWalkingDeadUniverse.txt
 ```

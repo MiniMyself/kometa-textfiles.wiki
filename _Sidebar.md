@@ -16,4 +16,5 @@
 - [NCISVerse](NCISVerse)
 - [One Chicago](One-Chicago)
 - [The Rookie](The-Rookie)
+- [The Vampire Diaries Universe](The-Vampire-Diaries-Universe)
 - [The Walking Dead Universe](The-Walking-Dead-Universe)
