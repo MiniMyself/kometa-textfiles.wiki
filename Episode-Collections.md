@@ -6,6 +6,7 @@ Each of these is an episode-level watch order for one franchise. Click through f
 
 | File | Franchise | Page |
 | ---- | --------- | ---- |
+| `Archieverse.txt` | The Archie Comics TV universe | [Archieverse](Archieverse) |
 | `Arrowverse.txt` | The CW's DC television universe | [Arrowverse](Arrowverse) |
 | `CSIVerse.txt` | The CSI franchise | [CSIVerse](CSIVerse) |
 | `FBI.txt` | Dick Wolf's FBI franchise | [FBI](FBI) |
