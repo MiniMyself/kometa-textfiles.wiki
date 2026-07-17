@@ -39,7 +39,7 @@ The NCIS franchise doesn't do crossover events that the other lists exist to unt
 ## Raw URL
 
 ```
-https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/NCISVerse.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/NCISVerse.txt
 ```
 
 ## Example
@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/NC
 ```yaml
 collections:
   NCISVerse:
-    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/NCISVerse.txt
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/NCISVerse.txt
     collection_order: custom
     builder_level: episode
     collection_mode: hide
@@ -59,4 +59,4 @@ If you're adding several of these lists, a shared template saves repeating those
 
 Episodes you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
-[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/NCISVerse.txt)
+[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/episode-collections/NCISVerse.txt)
