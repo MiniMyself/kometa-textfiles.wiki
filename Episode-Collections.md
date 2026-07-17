@@ -11,9 +11,9 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `CSIVerse.txt` | The CSI franchise | [CSIVerse](CSIVerse) |
 | `FBI.txt` | Dick Wolf's FBI franchise | [FBI](FBI) |
 | `NCISVerse.txt` | The NCIS franchise | [NCISVerse](NCISVerse) |
-| `OneChicago.txt` | The One Chicago franchise | [OneChicago](OneChicago) |
-| `TheRookie.txt` | The Rookie franchise | [TheRookie](TheRookie) |
-| `TheWalkingDeadUniverse.txt` | The Walking Dead universe | [TheWalkingDeadUniverse](TheWalkingDeadUniverse) |
+| `OneChicago.txt` | The One Chicago franchise | [OneChicago](One-Chicago) |
+| `TheRookie.txt` | The Rookie franchise | [TheRookie](The-Rookie) |
+| `TheWalkingDeadUniverse.txt` | The Walking Dead universe | [TheWalkingDeadUniverse](The-Walking-Dead-Universe) |
 
 All of them share the same structure. See [File Format](File-Format).
 
