@@ -10,7 +10,7 @@ Documentation for the `.txt` collection lists in [this repository](https://githu
 
 ## The lists
 
-**[Collection Files](Collection-Files)** - every file in the repo, with its raw URL and a link to a page covering the shows it includes and how it's ordered.
+**[Episode Collections](Episode-Collections)** - every file in the repo, with its raw URL and a link to a page covering the shows it includes and how it's ordered.
 
 ## Helping out
 
