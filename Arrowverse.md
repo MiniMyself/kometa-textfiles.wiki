@@ -42,7 +42,7 @@ The events the ordering exists to serve. Each runs as an unbroken block in the l
 ## Raw URL
 
 ```
-https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Arrowverse.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Arrowverse.txt
 ```
 
 ## Example
@@ -50,7 +50,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Ar
 ```yaml
 collections:
   Arrowverse:
-    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Arrowverse.txt
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Arrowverse.txt
     collection_order: custom
     builder_level: episode
     collection_mode: hide
@@ -62,4 +62,4 @@ If you're adding several of these lists, a shared template saves repeating those
 
 Episodes you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
-[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/Arrowverse.txt)
+[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/episode-collections/Arrowverse.txt)
