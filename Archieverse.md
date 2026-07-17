@@ -37,7 +37,7 @@ Note that *Katy Keene* is set roughly five years after *Riverdale*'s present day
 ## Raw URL
 
 ```
-https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Archieverse.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Archieverse.txt
 ```
 
 ## Example
@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Ar
 ```yaml
 collections:
   Archieverse:
-    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Archieverse.txt
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Archieverse.txt
     collection_order: custom
     builder_level: episode
     collection_mode: hide
@@ -57,4 +57,4 @@ If you're adding several of these lists, a shared template saves repeating those
 
 Episodes you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
-[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/Archieverse.txt)
+[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/episode-collections/Archieverse.txt)
