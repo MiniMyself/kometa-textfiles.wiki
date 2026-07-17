@@ -35,7 +35,7 @@ Sorting by date *and time* rather than date alone is what makes this work. Multi
 ## Raw URL
 
 ```
-https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/CSIVerse.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/CSIVerse.txt
 ```
 
 ## Example
@@ -43,7 +43,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/CS
 ```yaml
 collections:
   CSIVerse:
-    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/CSIVerse.txt
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/CSIVerse.txt
     collection_order: custom
     builder_level: episode
     collection_mode: hide
@@ -55,4 +55,4 @@ If you're adding several of these lists, a shared template saves repeating those
 
 Episodes you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
-[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/CSIVerse.txt)
+[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/episode-collections/CSIVerse.txt)
