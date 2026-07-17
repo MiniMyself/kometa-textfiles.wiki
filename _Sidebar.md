@@ -8,7 +8,7 @@
 
 **Episode Collections**
 
-- [All files](Collection-Files)
+- [All files](Episode-Collections)
 - [Archieverse](Archieverse)
 - [Arrowverse](Arrowverse)
 - [CSIVerse](CSIVerse)
