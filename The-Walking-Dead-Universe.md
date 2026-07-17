@@ -43,7 +43,7 @@ The two splits are the ones no episode number would ever reveal. *The Walking De
 ## Raw URL
 
 ```
-https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/TheWalkingDeadUniverse.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/TheWalkingDeadUniverse.txt
 ```
 
 ## Example
@@ -51,7 +51,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Th
 ```yaml
 collections:
   The Walking Dead Universe:
-    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/TheWalkingDeadUniverse.txt
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/TheWalkingDeadUniverse.txt
     collection_order: custom
     builder_level: episode
     collection_mode: hide
@@ -63,4 +63,4 @@ If you're adding several of these lists, a shared template saves repeating those
 
 Episodes you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
-[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/TheWalkingDeadUniverse.txt)
+[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/episode-collections/TheWalkingDeadUniverse.txt)
