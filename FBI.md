@@ -34,7 +34,7 @@ Note the 2021 event: *International*'s pilot is the third act of a crossover. Wa
 ## Raw URL
 
 ```
-https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/FBI.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt
 ```
 
 ## Example
@@ -42,7 +42,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/FB
 ```yaml
 collections:
   FBI:
-    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/FBI.txt
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt
     collection_order: custom
     builder_level: episode
     collection_mode: hide
@@ -54,4 +54,4 @@ If you're adding several of these lists, a shared template saves repeating those
 
 Episodes you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
-[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/FBI.txt)
+[View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/episode-collections/FBI.txt)
