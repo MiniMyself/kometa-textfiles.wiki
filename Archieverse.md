@@ -6,9 +6,9 @@ Roberto Aguirre-Sacasa's Archie Comics universe began with *Riverdale* in 2017 a
 
 | Show | Episodes | Seasons | Years | Links |
 | ---- | -------: | ------- | ----- | ----- |
-| Riverdale | 137 | 1–7 | 2017–2023 | [IMDb](https://www.imdb.com/title/tt5420376/) · [TVDb](https://thetvdb.com/dereferrer/series/311954) · [TMDb](https://www.themoviedb.org/tv/69050) |
-| Chilling Adventures of Sabrina | 36 | 1–2 | 2018–2020 | [IMDb](https://www.imdb.com/title/tt7569592/) · [TVDb](https://thetvdb.com/dereferrer/series/338947) · [TMDb](https://www.themoviedb.org/tv/79242) |
-| Katy Keene | 13 | 1 | 2020 | [IMDb](https://www.imdb.com/title/tt10312964/) · [TVDb](https://thetvdb.com/dereferrer/series/360898) · [TMDb](https://www.themoviedb.org/tv/87539) |
+| Riverdale | 137 | 1–7 | 2017–2023 | [Simkl](https://simkl.com/tv/564716/riverdale) · [IMDb](https://www.imdb.com/title/tt5420376/) · [TVDb](https://thetvdb.com/dereferrer/series/311954) · [TMDb](https://www.themoviedb.org/tv/69050) |
+| Chilling Adventures of Sabrina | 36 | 1–2 | 2018–2020 | [Simkl](https://simkl.com/tv/751254/chilling-adventures-of-sabrina) · [IMDb](https://www.imdb.com/title/tt7569592/) · [TVDb](https://thetvdb.com/dereferrer/series/338947) · [TMDb](https://www.themoviedb.org/tv/79242) |
+| Katy Keene | 13 | 1 | 2020 | [Simkl](https://simkl.com/tv/1057354/katy-keene) · [IMDb](https://www.imdb.com/title/tt10312964/) · [TVDb](https://thetvdb.com/dereferrer/series/360898) · [TMDb](https://www.themoviedb.org/tv/87539) |
 
 **186 episodes total.**
 

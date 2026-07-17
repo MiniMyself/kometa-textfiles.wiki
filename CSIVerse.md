@@ -6,11 +6,11 @@ CSI began in 2000 with the Las Vegas crime lab and spun off three sister series,
 
 | Show | Episodes | Seasons | Years | Links |
 | ---- | -------: | ------- | ----- | ----- |
-| CSI: Crime Scene Investigation | 335 | 1–15 | 2000–2015 | [IMDb](https://www.imdb.com/title/tt0247082/) · [TVDb](https://thetvdb.com/dereferrer/series/72546) · [TMDb](https://www.themoviedb.org/tv/1431) |
-| CSI: Miami | 232 | 1–10 | 2002–2012 | [IMDb](https://www.imdb.com/title/tt0313043/) · [TVDb](https://thetvdb.com/dereferrer/series/78310) · [TMDb](https://www.themoviedb.org/tv/1620) |
-| CSI: NY | 197 | 1–9 | 2004–2013 | [IMDb](https://www.imdb.com/title/tt0395843/) · [TVDb](https://thetvdb.com/dereferrer/series/73696) · [TMDb](https://www.themoviedb.org/tv/2458) |
-| CSI: Cyber | 31 | 1–2 | 2015–2016 | [IMDb](https://www.imdb.com/title/tt3560060/) · [TVDb](https://thetvdb.com/dereferrer/series/281551) · [TMDb](https://www.themoviedb.org/tv/61811) |
-| CSI: Vegas | 41 | 1–3 | 2021–2024 | [IMDb](https://www.imdb.com/title/tt12887536/) · [TVDb](https://thetvdb.com/dereferrer/series/400248) · [TMDb](https://www.themoviedb.org/tv/122194) |
+| CSI: Crime Scene Investigation | 335 | 1–15 | 2000–2015 | [Simkl](https://simkl.com/tv/2031/csi-crime-scene-investigation) · [IMDb](https://www.imdb.com/title/tt0247082/) · [TVDb](https://thetvdb.com/dereferrer/series/72546) · [TMDb](https://www.themoviedb.org/tv/1431) |
+| CSI: Miami | 232 | 1–10 | 2002–2012 | [Simkl](https://simkl.com/tv/8029/csi-miami) · [IMDb](https://www.imdb.com/title/tt0313043/) · [TVDb](https://thetvdb.com/dereferrer/series/78310) · [TMDb](https://www.themoviedb.org/tv/1620) |
+| CSI: NY | 197 | 1–9 | 2004–2013 | [Simkl](https://simkl.com/tv/3218/csi-ny) · [IMDb](https://www.imdb.com/title/tt0395843/) · [TVDb](https://thetvdb.com/dereferrer/series/73696) · [TMDb](https://www.themoviedb.org/tv/2458) |
+| CSI: Cyber | 31 | 1–2 | 2015–2016 | [Simkl](https://simkl.com/tv/50460/csi-cyber) · [IMDb](https://www.imdb.com/title/tt3560060/) · [TVDb](https://thetvdb.com/dereferrer/series/281551) · [TMDb](https://www.themoviedb.org/tv/61811) |
+| CSI: Vegas | 41 | 1–3 | 2021–2024 | [Simkl](https://simkl.com/tv/1582554/csi-vegas) · [IMDb](https://www.imdb.com/title/tt12887536/) · [TVDb](https://thetvdb.com/dereferrer/series/400248) · [TMDb](https://www.themoviedb.org/tv/122194) |
 
 **836 episodes total.**
 

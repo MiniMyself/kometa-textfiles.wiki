@@ -6,10 +6,10 @@ An episode-level watch order for the One Chicago franchise, interleaving all fou
 
 | Show | Episodes | Seasons | Years | Links |
 | ---- | -------: | ------- | ----- | ----- |
-| Chicago Fire | 295 | 1–14 | 2012– | [IMDb](https://www.imdb.com/title/tt2261391/) · [TVDb](https://thetvdb.com/dereferrer/series/258541) · [TMDb](https://www.themoviedb.org/tv/44006) |
-| Chicago P.D. | 264 | 1–13 | 2014– | [IMDb](https://www.imdb.com/title/tt2805096/) · [TVDb](https://thetvdb.com/dereferrer/series/269641) · [TMDb](https://www.themoviedb.org/tv/58841) |
-| Chicago Med | 219 | 1–11 | 2015– | [IMDb](https://www.imdb.com/title/tt4655480/) · [TVDb](https://thetvdb.com/dereferrer/series/295640) · [TMDb](https://www.themoviedb.org/tv/62650) |
-| Chicago Justice | 13 | 1 | 2017 | [IMDb](https://www.imdb.com/title/tt5640060/) · [TVDb](https://thetvdb.com/dereferrer/series/311896) · [TMDb](https://www.themoviedb.org/tv/67993) |
+| Chicago Fire | 295 | 1–14 | 2012– | [Simkl](https://simkl.com/tv/29719/chicago-fire) · [IMDb](https://www.imdb.com/title/tt2261391/) · [TVDb](https://thetvdb.com/dereferrer/series/258541) · [TMDb](https://www.themoviedb.org/tv/44006) |
+| Chicago P.D. | 264 | 1–13 | 2014– | [Simkl](https://simkl.com/tv/42092/chicago-pd) · [IMDb](https://www.imdb.com/title/tt2805096/) · [TVDb](https://thetvdb.com/dereferrer/series/269641) · [TMDb](https://www.themoviedb.org/tv/58841) |
+| Chicago Med | 219 | 1–11 | 2015– | [Simkl](https://simkl.com/tv/492206/chicago-med) · [IMDb](https://www.imdb.com/title/tt4655480/) · [TVDb](https://thetvdb.com/dereferrer/series/295640) · [TMDb](https://www.themoviedb.org/tv/62650) |
+| Chicago Justice | 13 | 1 | 2017 | [Simkl](https://simkl.com/tv/585798/chicago-justice) · [IMDb](https://www.imdb.com/title/tt5640060/) · [TVDb](https://thetvdb.com/dereferrer/series/311896) · [TMDb](https://www.themoviedb.org/tv/67993) |
 
 **791 episodes total.** *Fire*, *P.D.* and *Med* are all still running, so this list grows.
 

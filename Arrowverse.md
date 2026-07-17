@@ -6,17 +6,17 @@ The Arrowverse began in 2012 with *Arrow* and grew into eleven interconnected sh
 
 | Show | Episodes | Seasons | Years | Links |
 | ---- | -------: | ------- | ----- | ----- |
-| Arrow | 170 | 1–8 | 2012–2020 | [IMDb](https://www.imdb.com/title/tt2193021/) · [TVDb](https://thetvdb.com/dereferrer/series/257655) · [TMDb](https://www.themoviedb.org/tv/1412) |
-| The Flash | 184 | 1–9 | 2014–2023 | [IMDb](https://www.imdb.com/title/tt3107288/) · [TVDb](https://thetvdb.com/dereferrer/series/279121) · [TMDb](https://www.themoviedb.org/tv/60735) |
-| Constantine | 13 | 1 | 2014–2015 | [IMDb](https://www.imdb.com/title/tt3489184/) · [TVDb](https://thetvdb.com/dereferrer/series/273690) · [TMDb](https://www.themoviedb.org/tv/60743) |
-| Vixen | 12 | 1–2 | 2015–2016 | [IMDb](https://www.imdb.com/title/tt4406248/) · [TVDb](https://thetvdb.com/dereferrer/series/298305) · [TMDb](https://www.themoviedb.org/tv/62125) |
-| Supergirl | 126 | 1–6 | 2015–2021 | [IMDb](https://www.imdb.com/title/tt4016454/) · [TVDb](https://thetvdb.com/dereferrer/series/295759) · [TMDb](https://www.themoviedb.org/tv/62688) |
-| DC's Legends of Tomorrow | 110 | 1–7 | 2016–2022 | [IMDb](https://www.imdb.com/title/tt4532368/) · [TVDb](https://thetvdb.com/dereferrer/series/295760) · [TMDb](https://www.themoviedb.org/tv/62643) |
-| Freedom Fighters: The Ray | 12 | 1–2 | 2017–2018 | [IMDb](https://www.imdb.com/title/tt5957358/) · [TVDb](https://thetvdb.com/dereferrer/series/328982) · [TMDb](https://www.themoviedb.org/tv/75486) |
-| Black Lightning | 58 | 1–4 | 2018–2021 | [IMDb](https://www.imdb.com/title/tt6045840/) · [TVDb](https://thetvdb.com/dereferrer/series/332525) · [TMDb](https://www.themoviedb.org/tv/71663) |
-| Batwoman | 51 | 1–3 | 2019–2022 | [IMDb](https://www.imdb.com/title/tt8712204/) · [TVDb](https://thetvdb.com/dereferrer/series/361315) · [TMDb](https://www.themoviedb.org/tv/89247) |
-| Stargirl | 39 | 1–3 | 2020–2022 | [IMDb](https://www.imdb.com/title/tt8722888/) · [TVDb](https://thetvdb.com/dereferrer/series/361868) · [TMDb](https://www.themoviedb.org/tv/80986) |
-| Superman & Lois | 53 | 1–4 | 2021–2024 | [IMDb](https://www.imdb.com/title/tt11192306/) · [TVDb](https://thetvdb.com/dereferrer/series/375655) · [TMDb](https://www.themoviedb.org/tv/95057) |
+| Arrow | 170 | 1–8 | 2012–2020 | [Simkl](https://simkl.com/tv/2113/arrow) · [IMDb](https://www.imdb.com/title/tt2193021/) · [TVDb](https://thetvdb.com/dereferrer/series/257655) · [TMDb](https://www.themoviedb.org/tv/1412) |
+| The Flash | 184 | 1–9 | 2014–2023 | [Simkl](https://simkl.com/tv/49108/the-flash) · [IMDb](https://www.imdb.com/title/tt3107288/) · [TVDb](https://thetvdb.com/dereferrer/series/279121) · [TMDb](https://www.themoviedb.org/tv/60735) |
+| Constantine | 13 | 1 | 2014–2015 | [Simkl](https://simkl.com/tv/50458/constantine) · [IMDb](https://www.imdb.com/title/tt3489184/) · [TVDb](https://thetvdb.com/dereferrer/series/273690) · [TMDb](https://www.themoviedb.org/tv/60743) |
+| Vixen | 12 | 1–2 | 2015–2016 | [Simkl](https://simkl.com/tv/509546/vixen) · [IMDb](https://www.imdb.com/title/tt4406248/) · [TVDb](https://thetvdb.com/dereferrer/series/298305) · [TMDb](https://www.themoviedb.org/tv/62125) |
+| Supergirl | 126 | 1–6 | 2015–2021 | [Simkl](https://simkl.com/tv/501626/supergirl) · [IMDb](https://www.imdb.com/title/tt4016454/) · [TVDb](https://thetvdb.com/dereferrer/series/295759) · [TMDb](https://www.themoviedb.org/tv/62688) |
+| DC's Legends of Tomorrow | 110 | 1–7 | 2016–2022 | [Simkl](https://simkl.com/tv/547012/legends-of-tomorrow) · [IMDb](https://www.imdb.com/title/tt4532368/) · [TVDb](https://thetvdb.com/dereferrer/series/295760) · [TMDb](https://www.themoviedb.org/tv/62643) |
+| Freedom Fighters: The Ray | 12 | 1–2 | 2017–2018 | [Simkl](https://simkl.com/tv/688112/freedom-fighters-the-ray) · [IMDb](https://www.imdb.com/title/tt5957358/) · [TVDb](https://thetvdb.com/dereferrer/series/328982) · [TMDb](https://www.themoviedb.org/tv/75486) |
+| Black Lightning | 58 | 1–4 | 2018–2021 | [Simkl](https://simkl.com/tv/687245/black-lightning) · [IMDb](https://www.imdb.com/title/tt6045840/) · [TVDb](https://thetvdb.com/dereferrer/series/332525) · [TMDb](https://www.themoviedb.org/tv/71663) |
+| Batwoman | 51 | 1–3 | 2019–2022 | [Simkl](https://simkl.com/tv/1061880/batwoman) · [IMDb](https://www.imdb.com/title/tt8712204/) · [TVDb](https://thetvdb.com/dereferrer/series/361315) · [TMDb](https://www.themoviedb.org/tv/89247) |
+| Stargirl | 39 | 1–3 | 2020–2022 | [Simkl](https://simkl.com/tv/1068724/stargirl) · [IMDb](https://www.imdb.com/title/tt8722888/) · [TVDb](https://thetvdb.com/dereferrer/series/361868) · [TMDb](https://www.themoviedb.org/tv/80986) |
+| Superman & Lois | 53 | 1–4 | 2021–2024 | [Simkl](https://simkl.com/tv/1242644/superman-and-lois) · [IMDb](https://www.imdb.com/title/tt11192306/) · [TVDb](https://thetvdb.com/dereferrer/series/375655) · [TMDb](https://www.themoviedb.org/tv/95057) |
 
 **828 episodes total.** Every show is included in full, including the two CW Seed animated web series (Vixen and Freedom Fighters: The Ray), whose episodes run only 4–8 minutes each.
 
