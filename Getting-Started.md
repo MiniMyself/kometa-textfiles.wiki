@@ -62,7 +62,7 @@ collections:
     template: {name: TV Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt}
 ```
 
-Adding another franchise is a one-liner: copy a block, change the collection name and the filename in the URL. The raw URL for every file is listed on [Collection Files](Collection-Files).
+Adding another franchise is a one-liner: copy a block, change the collection name and the filename in the URL. The raw URL for every file is listed on [Episode Collections](Episode-Collections).
 
 ---
 
