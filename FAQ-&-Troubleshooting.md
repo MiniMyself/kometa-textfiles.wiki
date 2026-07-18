@@ -1,3 +1,15 @@
+### Why does this repo exist?
+
+I started this because there weren't many **episode-level** builders for Kometa, and each existing route had a catch.
+
+- Trakt was what I used first, until VIP pricing climbed and the UI changed. Without VIP, lists are too limited.
+- Building in Plex directly felt overly complicated and could potentially give issues, since everyone's library differs.
+- IMDb lists work but were slower to create and more difficult to maintain than I like.
+
+Kometa's `text_file` builder finally offered a clean, quick way to define these lists.
+
+---
+
 ### Do I need to download the files?
 
 No. Kometa fetches them over HTTPS every run. Put the raw URL in `text_file:` and you're done — see [Getting Started](Getting-Started).
