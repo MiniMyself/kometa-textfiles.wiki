@@ -10,6 +10,7 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `Arrowverse.txt` | The CW's DC television universe | [Arrowverse](Arrowverse) |
 | `CSIVerse.txt` | The CSI franchise | [CSIVerse](CSIVerse) |
 | `FBI.txt` | Dick Wolf's FBI franchise | [FBI](FBI) |
+| `GreysAnatomyUniverse.txt` | ABC's Grey's Anatomy shared universe | [Grey's Anatomy Universe](Grey's-Anatomy-Universe) |
 | `NCISVerse.txt` | The NCIS franchise | [NCISVerse](NCISVerse) |
 | `OneChicago.txt` | The One Chicago franchise | [One Chicago](One-Chicago) |
 | `StarTrek.txt` | The complete Star Trek TV franchise in air-date order | [Star Trek](Star-Trek) |
@@ -29,6 +30,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Arrowverse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/CSIVerse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt
+https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/GreysAnatomyUniverse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/NCISVerse.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/OneChicago.txt
 https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/StarTrek.txt
