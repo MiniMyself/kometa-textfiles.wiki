@@ -15,6 +15,8 @@
 - [FBI](FBI)
 - [NCISVerse](NCISVerse)
 - [One Chicago](One-Chicago)
+- [Star Trek](Star-Trek) - Air-date order
+- [Star Trek Timeline](Star-Trek-Timeline) - in-universe order
 - [The Rookie](The-Rookie)
 - [The Vampire Diaries Universe](The-Vampire-Diaries-Universe)
 - [The Walking Dead Universe](The-Walking-Dead-Universe)
