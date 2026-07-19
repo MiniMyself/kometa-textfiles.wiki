@@ -12,8 +12,6 @@ Criminal Minds began in 2005 as a case-of-the-week procedural about the FBI's Be
 
 **403 episodes total.** *Criminal Minds: Evolution* is still running, so this list still grows.
 
-**Excluded:** Specials
-
 ## Ordering
 
 Ordered by actual air date and time per [TVmaze](https://www.tvmaze.com), with airtimes verified per episode.
