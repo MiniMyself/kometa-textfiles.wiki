@@ -15,8 +15,8 @@
 - [Bosch](Bosch)
 - [Criminal Minds](Criminal-Minds)
 - [CSIVerse](CSIVerse)
-- [Duttonverse](Duttonverse)
-- [Duttonverse Timeline](Duttonverse-Timeline)
+- [Duttonverse](Duttonverse) - Air-date order
+- [Duttonverse Timeline](Duttonverse-Timeline) - in-universe order
 - [FBI](FBI)
 - [Grey's Anatomy Universe](Grey's-Anatomy-Universe)
 - [NCISVerse](NCISVerse)
