@@ -6,7 +6,7 @@ Each of these is an episode-level watch order for one franchise. Click through f
 
 | File | Franchise | Page |
 | ---- | --------- | ---- |
-| `911.txt` | The 9-1-1 franchise | [9-1-1](911) |
+| `911.txt` | The 9-1-1 franchise | [9-1-1](9‐1‐1) |
 | `AnneRicesImmortalUniverse.txt` | AMC's Anne Rice shared universe | [Anne Rice's Immortal Universe](Anne-Rice's-Immortal-Universe) |
 | `Archieverse.txt` | The Archie Comics TV universe | [Archieverse](Archieverse) |
 | `Arrowverse.txt` | The CW's DC television universe | [Arrowverse](Arrowverse) |
