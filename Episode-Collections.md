@@ -29,6 +29,8 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `StargateTimeline.txt` | The Stargate franchise as a curated chronological watch order | [Stargate Timeline](Stargate-Timeline) |
 | `StarTrek.txt` | The complete Star Trek TV franchise in air-date order | [Star Trek](Star-Trek) |
 | `StarTrekTimeline.txt` | Every Star Trek series in in-universe chronological watch order | [Star Trek Timeline](Star-Trek-Timeline) |
+| `TheBoysUniverse.txt` | Amazon's superhero franchise | [The Boys Universe](The-Boys-Universe) |
+| `TheDefendersSaga.txt` | Marvel's street-level Netflix heroes | [The Defenders Saga](The-Defenders-Saga) |
 | `TheRookie.txt` | The Rookie franchise | [The Rookie](The-Rookie) |
 | `TheVampireDiariesUniverse.txt` | Julie Plec's vampire universe | [The Vampire Diaries Universe](The-Vampire-Diaries-Universe) |
 | `TheWalkingDeadUniverse.txt` | The Walking Dead universe | [The Walking Dead Universe](The-Walking-Dead-Universe) |

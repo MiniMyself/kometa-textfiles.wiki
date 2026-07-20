@@ -32,6 +32,8 @@
 - [Stargate Timeline](Stargate-Timeline) - in-universe order
 - [Star Trek](Star-Trek) - air-date order
 - [Star Trek Timeline](Star-Trek-Timeline) - in-universe order
+- [The Boys Universe](The-Boys-Universe)
+- [The Defenders Saga](The-Defenders-Saga)
 - [The Rookie](The-Rookie)
 - [The Vampire Diaries Universe](The-Vampire-Diaries-Universe)
 - [The Walking Dead Universe](The-Walking-Dead-Universe)
