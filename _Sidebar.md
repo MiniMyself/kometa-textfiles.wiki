@@ -22,7 +22,7 @@
 - [FBI](FBI)
 - [Grey's Anatomy Universe](Grey's-Anatomy-Universe)
 - [Law & Order Franchise](Law-&-Order-Franchise)
-- [Lenkov-verse](Lenkov-verse)
+- [Lenkov-verse](Lenkov‐verse)
 - [NCISVerse](NCISVerse)
 - [NuWhoniverse](NuWhoniverse)
 - [One Chicago](One-Chicago)
