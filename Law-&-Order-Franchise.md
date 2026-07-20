@@ -14,11 +14,11 @@ Law & Order began in 1990 and has never really stopped: the original ran twenty 
 | Law & Order: Trial by Jury | 13 | 1 | 2005–2006 | [Simkl](https://simkl.com/tv/3722/law-and-order-trial-by-jury) · [IMDb](https://www.imdb.com/title/tt0406429/) · [TVDb](https://thetvdb.com/dereferrer/series/74191) · [TMDb](https://www.themoviedb.org/tv/3357) |
 | Law & Order: Organized Crime | 75 | 1–5 | 2021–2025 | [Simkl](https://simkl.com/tv/1361672/law-and-order-organized-crime) · [IMDb](https://www.imdb.com/title/tt12677870/) · [TVDb](https://thetvdb.com/dereferrer/series/383397) · [TMDb](https://www.themoviedb.org/tv/106158) |
 | Law & Order True Crime | 8 | 1 | 2017 | [Simkl](https://simkl.com/tv/686250/law-and-order-true-crime) · [IMDb](https://www.imdb.com/title/tt6110318/) · [TVDb](https://thetvdb.com/dereferrer/series/328518) · [TMDb](https://www.themoviedb.org/tv/72496) |
-| Law & Order: Toronto — Criminal Intent | 31 | 1–4 | 2024– | [Simkl](https://simkl.com/tv/2186041/law-and-order-toronto-criminal-intent) · [IMDb](https://www.imdb.com/title/tt27954448/) · [TVDb](https://thetvdb.com/dereferrer/series/435958) · [TMDb](https://www.themoviedb.org/tv/228026) |
+| Law & Order Toronto: Criminal Intent | 31 | 1–4 | 2024– | [Simkl](https://simkl.com/tv/2186041/law-and-order-toronto-criminal-intent) · [IMDb](https://www.imdb.com/title/tt27954448/) · [TVDb](https://thetvdb.com/dereferrer/series/435958) · [TMDb](https://www.themoviedb.org/tv/228026) |
 
 **1,537 episodes total.**
 
-*Law & Order*, *Special Victims Unit*, and *Law & Order: Toronto — Criminal Intent* are still running, so this list still grows.
+*Law & Order*, *Special Victims Unit*, and *Law & Order Toronto: Criminal Intent* are still running, so this list still grows.
 
 **Excluded:** Specials and the non-English adaptations. Also *Conviction* (2006), which spun off from *Trial by Jury* but dropped the "Law & Order" name. Finally the TV movie *Exiled: A Law & Order Movie* (1998).
 
