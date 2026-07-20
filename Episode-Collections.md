@@ -32,6 +32,6 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `TheVampireDiariesUniverse.txt` | Julie Plec's vampire universe | [The Vampire Diaries Universe](The-Vampire-Diaries-Universe) |
 | `TheWalkingDeadUniverse.txt` | The Walking Dead universe | [The Walking Dead Universe](The-Walking-Dead-Universe) |
 | `Whoniverse.txt` | The complete Doctor Who universe, 1963–present | [Whoniverse](Whoniverse) |
-| `TheXFilesUniverse.txt` | The X-Files Universe | [The X-Files Universe](The-X-Files-Universe) |
+| `TheXFilesUniverse.txt` | The X-Files Universe | [The X-Files Universe](The-X‐Files-Universe) |
 
 All of them share the same structure. See [File Format](File-Format).
