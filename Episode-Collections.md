@@ -19,6 +19,7 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `FBI.txt` | Dick Wolf's FBI franchise | [FBI](FBI) |
 | `GreysAnatomyUniverse.txt` | ABC's Grey's Anatomy shared universe | [Grey's Anatomy Universe](Grey's-Anatomy-Universe) |
 | `LawOrderFranchise.txt` | Dick Wolf's Law & Order universe | [Law & Order Franchise](Law-&-Order-Franchise) |
+| `Lenkov-verse.txt` | Peter Lenkov's CBS reboot universe | [Lenkov-verse](Lenkov-verse) |
 | `NCISVerse.txt` | The NCIS franchise | [NCISVerse](NCISVerse) |
 | `NuWhoniverse.txt` | The modern Doctor Who shared universe | [NuWhoniverse](NuWhoniverse) |
 | `OneChicago.txt` | The One Chicago franchise | [One Chicago](One-Chicago) |
