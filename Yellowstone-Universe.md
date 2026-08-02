@@ -1,4 +1,4 @@
-> **Also available:** the Dutton-family-only lists, which drop the two non-Dutton entries below: [Duttonverse](Duttonverse) (broadcast order) and [Duttonverse Timeline](Duttonverse-Timeline) (in-universe order).
+> **Also available:** [Yellowstone Universe Timeline](Yellowstone-Universe-Timeline) - the same seven shows in in-universe order instead of broadcast order. Or the Dutton-family-only lists, which drop the two non-Dutton entries below: [Duttonverse](Duttonverse) (broadcast order) and [Duttonverse Timeline](Duttonverse-Timeline) (in-universe order).
 
 An episode-level watch order for the *entire* Yellowstone universe, every Taylor Sheridan series set in that world, woven into a single stream by broadcast date.
 

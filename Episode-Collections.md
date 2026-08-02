@@ -37,5 +37,6 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `Whoniverse.txt` | The complete Doctor Who universe, 1963–present | [Whoniverse](Whoniverse) |
 | `TheXFilesUniverse.txt` | The X-Files Universe | [The X-Files Universe](The-X‐Files-Universe) |
 | `YellowstoneUniverse.txt` | Taylor Sheridan's greater Yellowstone Universe | [Yellowstone Universe](Yellowstone-Universe) |
+| `YellowstoneUniverseTimeline.txt` | Taylor Sheridan's greater Yellowstone Universe in timeline order | [Yellowstone Universe Timeline](Yellowstone-Universe-Timeline) |
 
 All of them share the same structure. See [File Format](File-Format).

@@ -1,4 +1,4 @@
-> **Also available:** [Duttonverse Timeline](Duttonverse-Timeline) - the same franchise in in-universe (Dutton-family timeline) order instead of broadcast order. For every Yellowstone-universe show, including the non-Dutton series *The Madison* and *Lawmen: Bass Reeves*, see [Yellowstone Universe](Yellowstone-Universe).
+> **Also available:** [Duttonverse Timeline](Duttonverse-Timeline) - the same franchise in in-universe (Dutton-family timeline) order instead of broadcast order. For every Yellowstone-universe show, including the non-Dutton series *The Madison* and *Lawmen: Bass Reeves*, see [Yellowstone Universe](Yellowstone-Universe) (broadcast order) or [Yellowstone Universe Timeline](Yellowstone-Universe-Timeline) (in-universe order).
 
 An episode-level watch order for the entire *Yellowstone* franchise: the "Duttonverse". With every series woven into a single stream by broadcast date.
 

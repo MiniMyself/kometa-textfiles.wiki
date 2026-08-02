@@ -39,4 +39,5 @@
 - [The Walking Dead Universe](The-Walking-Dead-Universe)
 - [The X-Files Universe](The-X‐Files-Universe)
 - [Whoniverse](Whoniverse)
-- [Yellowstone Universe](Yellowstone-Universe)
+- [Yellowstone Universe](Yellowstone-Universe) - air-date order
+- [Yellowstone Universe Timeline](Yellowstone-Universe-Timeline) - in-universe order
