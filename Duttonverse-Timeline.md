@@ -1,4 +1,4 @@
-> **Also available:** [Duttonverse](Duttonverse) - the same franchise in broadcast (air-date) order instead of in-universe order.
+> **Also available:** [Duttonverse](Duttonverse) - the same franchise in broadcast (air-date) order instead of in-universe order. For every Yellowstone-universe show, including the non-Dutton series *The Madison* and *Lawmen: Bass Reeves*, see [Yellowstone Universe](Yellowstone-Universe).
 
 An episode-level watch order for the *Yellowstone* franchise: the "Duttonverse". Arranged in in-universe chronological order rather than by broadcast date.
 
@@ -16,7 +16,7 @@ Taylor Sheridan built the *Yellowstone* saga backwards: the flagship present-day
 
 **100 episodes total.** *Marshals* and *Dutton Ranch* are both still running, so this list still grows.
 
-**Excluded:** *Lawmen: Bass Reeves*, which is set in the greater Duttonverse but is not a Dutton-family story.
+**Excluded:** *The Madison* (2026), a Yellowstone-verse series following the new, non-Dutton Clyburn family, and *Lawmen: Bass Reeves* (2023). Both are set in the greater Duttonverse but neither is a Dutton-family story.
 
 ## Ordering
 

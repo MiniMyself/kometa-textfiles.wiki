@@ -14,8 +14,8 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `Buffyverse.txt` | Joss Whedon's Buffyverse franchise | [Buffyverse](Buffyverse) |
 | `CriminalMinds.txt` | The Criminal Minds franchise | [Criminal Minds](Criminal-Minds) |
 | `CSIVerse.txt` | The CSI franchise | [CSIVerse](CSIVerse) |
-| `Duttonverse.txt` | Taylor Sheridan's Yellowstone universe | [Duttonverse](Duttonverse) |
-| `DuttonverseTimeline.txt` | The Yellowstone universe in family-timeline order | [Duttonverse Timeline](Duttonverse-Timeline) |
+| `Duttonverse.txt` | Taylor Sheridan's Dutton-family shows in the Yellowstone universe | [Duttonverse](Duttonverse) |
+| `DuttonverseTimeline.txt` | The Dutton-family shows in family-timeline order | [Duttonverse Timeline](Duttonverse-Timeline) |
 | `FBI.txt` | Dick Wolf's FBI franchise | [FBI](FBI) |
 | `GreysAnatomyUniverse.txt` | ABC's Grey's Anatomy shared universe | [Grey's Anatomy Universe](Grey's-Anatomy-Universe) |
 | `LawOrderFranchise.txt` | Dick Wolf's Law & Order universe | [Law & Order Franchise](Law-&-Order-Franchise) |
@@ -36,5 +36,6 @@ Each of these is an episode-level watch order for one franchise. Click through f
 | `TheWalkingDeadUniverse.txt` | The Walking Dead universe | [The Walking Dead Universe](The-Walking-Dead-Universe) |
 | `Whoniverse.txt` | The complete Doctor Who universe, 1963–present | [Whoniverse](Whoniverse) |
 | `TheXFilesUniverse.txt` | The X-Files Universe | [The X-Files Universe](The-X‐Files-Universe) |
+| `YellowstoneUniverse.txt` | Taylor Sheridan's greater Yellowstone Universe | [Yellowstone Universe](Yellowstone-Universe) |
 
 All of them share the same structure. See [File Format](File-Format).

@@ -1,4 +1,4 @@
-> **Also available:** [Duttonverse Timeline](Duttonverse-Timeline) - the same franchise in in-universe (Dutton-family timeline) order instead of broadcast order.
+> **Also available:** [Duttonverse Timeline](Duttonverse-Timeline) - the same franchise in in-universe (Dutton-family timeline) order instead of broadcast order. For every Yellowstone-universe show, including the non-Dutton series *The Madison* and *Lawmen: Bass Reeves*, see [Yellowstone Universe](Yellowstone-Universe).
 
 An episode-level watch order for the entire *Yellowstone* franchise: the "Duttonverse". With every series woven into a single stream by broadcast date.
 
@@ -16,7 +16,7 @@ Taylor Sheridan's *Yellowstone* began in 2018 and grew into a sprawl of prequels
 
 **100 episodes total.** *Marshals* and *Dutton Ranch* are both still running, so this list still grows.
 
-**Excluded:** *Lawmen: Bass Reeves*, which is set in the greater Duttonverse but is not a Dutton-family story.
+**Excluded:** *The Madison* (2026), a Yellowstone-verse series following the new, non-Dutton Clyburn family, and *Lawmen: Bass Reeves* (2023). Both are set in the greater Duttonverse but neither is a Dutton-family story.
 
 ## Ordering
 
