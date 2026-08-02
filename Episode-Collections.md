@@ -2,7 +2,7 @@ Every episode collection file in the repository, what it's for, and how to refer
 
 ## The collection lists
 
-Each of these is an episode-level watch order for one franchise. Click through for the shows covered, the ordering method, and the exact raw URL.
+Each of these is an episode-level watch order for one franchise or universe. Click through for the shows covered, the ordering method, and the exact raw URL.
 
 | File | Franchise | Page |
 | ---- | --------- | ---- |

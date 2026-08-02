@@ -1,78 +1,101 @@
 ## Requirements
 
 - A working [Kometa](https://kometa.wiki) installation
-- A **Show library** in Plex containing the shows in the franchise
+- A **Show library** in Plex for episode collections, and/or a **Movie library** for movie collections
 
 ---
 
 ## 1. Reference a collection file from your `config.yml`
 
-In the library you want these collections to appear in:
+Point each library at whichever collection file it should build. Episode collections go in a Show library, movie collections in a Movie library:
 
 ```yaml
 libraries:
   TV Shows:
     collection_files:
-      - file: config/TV-Franchises.yml
+      - file: config/Episode-Collections.yml
+  Movies:
+    collection_files:
+      - file: config/Movie-Collections.yml
 ```
 
-Adjust the path and filename to match wherever you store your collection files.
+Adjust the paths and filenames to match wherever you store your collection files.
 
 ---
 
 ## 2. Create the collection file
 
-The example below uses a shared template so that each franchise is a one-line addition. A template is not required, but it saves repeating the same six settings for every collection.
+The examples below use a shared template so that each list is a one-line addition. A template is not required, but it saves repeating the same settings for every collection.
 
-`TV-Franchises.yml`:
+**Episode collections** - `Episode-Collections.yml`:
 
 ```yaml
 templates:
-  TV Collection:
+  Episode Collection:
     text_file: <<text_file>>
     collection_order: custom
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
-    summary: "Chronological viewing order of all <<collection_name>> TV shows"
+    summary: "Chronological viewing order of all <<collection_name>> episodes"
+```
+
+**Movie collections** - `Movie-Collections.yml`:
+
+```yaml
+templates:
+  Movie Collection:
+    text_file: <<text_file>>
+    collection_order: custom
+    collection_mode: hide
+    sync_mode: sync
+    summary: "Chronological viewing order of all <<collection_name>> movies"
 ```
 
 What each setting does:
 
 | Setting | Why |
 | ------- | --- |
-| `text_file` | Pulls the episode list straight from this repo |
+| `text_file` | Pulls the list straight from this repo |
 | `collection_order: custom` | Keeps Plex's sort identical to the order in the text file |
-| `builder_level: episode` | Builds a collection of **episodes**, not shows |
-| `collection_mode: hide` | Keeps the collection out of the library's main view. Reach the collection from the library's **Collections** tab. The episodes inside the collections stay visible in their own shows as normal |
+| `builder_level: episode` | Builds a collection of **episodes**, not shows. **Episode collections only** |
+| `collection_mode: hide` | Keeps the collection out of the library's main view. Reach the collection from the library's **Collections** tab. The items inside the collection stay visible in their own shows or movies as normal |
 | `sync_mode: sync` | Removes anything from the collection that is no longer in the text file |
-| `summary` | Auto-generates a description using the collection name |
+| `summary` | A description using the collection name |
 
 ---
 
 ## 3. Add your collections
 
-In the same file:
+In `Episode-Collections.yml`:
 
 ```yaml
 collections:
   Arrowverse:
-    template: {name: TV Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Arrowverse.txt}
+    template: {name: Episode Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Arrowverse.txt}
   FBI:
-    template: {name: TV Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt}
+    template: {name: Episode Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/FBI.txt}
 ```
 
-Adding another franchise is a one-liner: copy a block, change the collection name and the filename in the URL. The raw URL for every file is listed on [Episode Collections](Episode-Collections).
+In `Movie-Collections.yml`:
+
+```yaml
+collections:
+  Realer Than Real Universe:
+    template: {name: Movie Collection, text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/RealerThanRealUniverse.txt}
+```
+
+Adding another collection is a one-liner: copy a block, change the collection name and the filename in the URL. The raw URL for every file is listed on [Episode Collections](Episode-Collections) and [Movie Collections](Movie-Collections).
 
 ---
 
 ## 4. Run Kometa
 
-Run Kometa as you normally would. The collection appears in the library you configured, containing every episode from the list that exists in your Plex library, in list order.
+Run Kometa as you normally would. Each collection appears in the library you configured, containing every item from the list that exists in your Plex library, in list order.
 
-Because the files are fetched live from GitHub on each run, any correction or addition made in this repo reaches your server on your next run — you never have to update anything by hand.
+Because the files are fetched live from GitHub on each run, any correction or addition made in this repo reaches your server on your next run. You never have to update anything by hand.
 
 ## Notes & caveats
 
-- **Only what you own shows up.** Episodes you don't have in Plex are simply skipped, so a partial library gives you a partial (but still correctly ordered) collection.
+- **Only what you own shows up.** Anything you don't have in Plex, an episode or a movie, is simply skipped, so a partial library gives you a partial (but still correctly ordered) collection.
 - Crossover-heavy franchises have no single "official" order. These lists reflect a sensible, widely-used chronological / crossover-aware order. If you disagree with a placement, see [Contributing](Contributing).

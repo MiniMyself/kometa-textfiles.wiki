@@ -1,23 +1,33 @@
-Corrections, missing episodes, ordering fixes and brand-new franchises are all welcome.
+Corrections, missing entries, ordering fixes and brand-new lists are all welcome.
 
 ## Two ways to contribute
 
-1. **Open an [issue](https://github.com/MiniMyself/kometa-textfiles/issues)** describing the change or the new franchise. Best if you've spotted a problem but don't want to edit files yourself.
+1. **Open an [issue](https://github.com/MiniMyself/kometa-textfiles/issues)** describing the change or the new list. Best if you've spotted a problem but don't want to edit files yourself.
 2. **Open a pull request.** Fork the repo, edit or add the `.txt` file, and submit it. Best if you already know exactly what the fix is.
 
-## Conventions for a new franchise
+## Conventions for a new list
 
-- Name the file after the franchise (e.g. `Arrowverse.txt`)
+### Episode collections
+
+- Name the file after the franchise or universe (e.g. `Arrowverse.txt`), in the `episode-collections/` folder
 - Use TVDb IDs, via `tvdb_episode:`
 - Start the file with the standard header comments: `# Last updated:`, `# Scope:`, and the ordering source
 - Add a trailing comment on every line with the show, season/episode and title, so the list stays reviewable
+- One item per line, in viewing order
+
+### Movie collections
+
+- Name the file after the franchise or universe (e.g. `RealerThanRealUniverse.txt`), in the `movie-collections/` folder
+- Use TMDb IDs, via `tmdb:`
+- Start the file with the standard header comments: `# Last updated:`, `# Scope:`, and the ordering source
+- Add a trailing comment on every line with the movie title and year, so the list stays reviewable
 - One item per line, in viewing order
 
 See [File Format](File-Format) for the syntax, and any existing file for a working example.
 
 ## A note on ordering disputes
 
-Crossover-heavy franchises have no single "official" order, and reasonable people place episodes differently. If you're proposing a re-order, say **why**.
+Crossover-heavy franchises have no single "official" order, and reasonable people place entries differently. If you're proposing a re-order, say **why**.
 A link to the source you're following is far more persuasive than a bare list, and it can be recorded in the file's header for whoever comes next.
 
 ## Credits
