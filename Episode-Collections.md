@@ -17,6 +17,8 @@ Each of these is an episode-level watch order for one franchise or universe. Cli
 | `Duttonverse.txt` | Taylor Sheridan's Dutton-family shows in the Yellowstone universe | [Duttonverse](Duttonverse) |
 | `DuttonverseTimeline.txt` | The Dutton-family shows in family-timeline order | [Duttonverse Timeline](Duttonverse-Timeline) |
 | `FBI.txt` | Dick Wolf's FBI franchise | [FBI](FBI) |
+| `GameOfThronesUniverse.txt` | HBO's Game of Thrones TV universe, air-date order | [Game of Thrones Universe](Game-of-Thrones-Universe) |
+| `GameOfThronesUniverseTimeline.txt` | HBO's Game of Thrones TV universe, in-world chronology | [Game of Thrones Universe Timeline](Game-of-Thrones-Universe-Timeline) |
 | `GreysAnatomyUniverse.txt` | ABC's Grey's Anatomy shared universe | [Grey's Anatomy Universe](Grey's-Anatomy-Universe) |
 | `LawOrderFranchise.txt` | Dick Wolf's Law & Order universe | [Law & Order Franchise](Law-&-Order-Franchise) |
 | `Lenkov-verse.txt` | Peter Lenkov's CBS reboot universe | [Lenkov-verse](Lenkov‐verse) |

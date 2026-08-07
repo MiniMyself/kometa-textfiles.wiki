@@ -20,6 +20,8 @@
 - [Duttonverse](Duttonverse) - air-date order
 - [Duttonverse Timeline](Duttonverse-Timeline) - in-universe order
 - [FBI](FBI)
+- [Game of Thrones Universe](Game-of-Thrones-Universe) - air-date order
+- [Game of Thrones Universe Timeline](Game-of-Thrones-Universe-Timeline) - in-universe order
 - [Grey's Anatomy Universe](Grey's-Anatomy-Universe)
 - [Law & Order Franchise](Law-&-Order-Franchise)
 - [Lenkov-verse](Lenkov‐verse)
