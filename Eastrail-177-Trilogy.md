@@ -6,9 +6,9 @@ The trilogy began in 2000 with *Unbreakable*, a standalone film, and only became
 
 | Movie                | Year | Links |
 | -------------------- | ---- | ----- |
-| **Unbreakable**      | 2000 | [Simkl](https://simkl.com/movies/62818/unbreakable) · [IMDb](https://www.imdb.com/title/tt0217869/) · [Letterboxd](https://letterboxd.com/film/unbreakable/) · [TMDb](https://www.themoviedb.org/movie/9741) |
-| **Split**            | 2016 | [Simkl](https://simkl.com/movies/603886/split) · [IMDb](https://www.imdb.com/title/tt4972582/) · [Letterboxd](https://letterboxd.com/film/split-2016/) · [TMDb](https://www.themoviedb.org/movie/381288) |
-| **Glass**            | 2019 | [Simkl](https://simkl.com/movies/674428/glass) · [IMDb](https://www.imdb.com/title/tt6823368/) · [Letterboxd](https://letterboxd.com/film/glass-2019/) · [TMDb](https://www.themoviedb.org/movie/450465) |
+| Unbreakable      | 2000 | [Simkl](https://simkl.com/movies/62818/unbreakable) · [IMDb](https://www.imdb.com/title/tt0217869/) · [Letterboxd](https://letterboxd.com/film/unbreakable/) · [TMDb](https://www.themoviedb.org/movie/9741) |
+| Split            | 2016 | [Simkl](https://simkl.com/movies/603886/split) · [IMDb](https://www.imdb.com/title/tt4972582/) · [Letterboxd](https://letterboxd.com/film/split-2016/) · [TMDb](https://www.themoviedb.org/movie/381288) |
+| Glass            | 2019 | [Simkl](https://simkl.com/movies/674428/glass) · [IMDb](https://www.imdb.com/title/tt6823368/) · [Letterboxd](https://letterboxd.com/film/glass-2019/) · [TMDb](https://www.themoviedb.org/movie/450465) |
 
 **3 movies total.**
 

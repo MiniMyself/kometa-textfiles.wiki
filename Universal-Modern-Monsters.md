@@ -8,13 +8,13 @@ Following Wikipedia's split of the post-classic films, this list covers the "Mod
 
 | Movie                                 | Year | Links |
 | ------------------------------------- | ---- | ----- |
-| Dracula Untold (2014)                 | 2014 | [Simkl](https://simkl.com/movies/118642/dracula-untold) · [IMDb](https://www.imdb.com/title/tt0829150/) · [Letterboxd](https://letterboxd.com/film/dracula-untold/) · [TMDb](https://www.themoviedb.org/movie/49017-dracula-untold) |
-| The Mummy (2017)                      | 2017 | [Simkl](https://simkl.com/movies/401626/the-mummy) · [IMDb](https://www.imdb.com/title/tt2345759/) · [Letterboxd](https://letterboxd.com/film/the-mummy-2017/) · [TMDb](https://www.themoviedb.org/movie/282035-the-mummy) |
-| The Invisible Man (2020)              | 2020 | [Simkl](https://simkl.com/movies/999270/the-invisible-man) · [IMDb](https://www.imdb.com/title/tt1051906/) · [Letterboxd](https://letterboxd.com/film/the-invisible-man-2020/) · [TMDb](https://www.themoviedb.org/movie/570670-the-invisible-man) |
-| Renfield (2023)                       | 2023 | [Simkl](https://simkl.com/movies/1211372/renfield) · [IMDb](https://www.imdb.com/title/tt11358390/) · [Letterboxd](https://letterboxd.com/film/renfield/) · [TMDb](https://www.themoviedb.org/movie/649609-renfield) |
-| The Last Voyage of the Demeter (2023) | 2023 | [Simkl](https://simkl.com/movies/1179232/the-last-voyage-of-the-demeter) · [IMDb](https://www.imdb.com/title/tt1001520/) · [Letterboxd](https://letterboxd.com/film/the-last-voyage-of-the-demeter/) · [TMDb](https://www.themoviedb.org/movie/635910-the-last-voyage-of-the-demeter) |
-| Abigail (2024)                        | 2024 | [Simkl](https://simkl.com/movies/2140039/abigail) · [IMDb](https://www.imdb.com/title/tt27489557/) · [Letterboxd](https://letterboxd.com/film/abigail-2024/) · [TMDb](https://www.themoviedb.org/movie/1111873-abigail) |
-| Wolf Man (2025)                       | 2025 | [Simkl](https://simkl.com/movies/1359326/wolf-man) · [IMDb](https://www.imdb.com/title/tt4216984/) · [Letterboxd](https://letterboxd.com/film/wolf-man-2025/) · [TMDb](https://www.themoviedb.org/movie/710295-wolf-man) |
+| Dracula Untold                 | 2014 | [Simkl](https://simkl.com/movies/118642/dracula-untold) · [IMDb](https://www.imdb.com/title/tt0829150/) · [Letterboxd](https://letterboxd.com/film/dracula-untold/) · [TMDb](https://www.themoviedb.org/movie/49017-dracula-untold) |
+| The Mummy                      | 2017 | [Simkl](https://simkl.com/movies/401626/the-mummy) · [IMDb](https://www.imdb.com/title/tt2345759/) · [Letterboxd](https://letterboxd.com/film/the-mummy-2017/) · [TMDb](https://www.themoviedb.org/movie/282035-the-mummy) |
+| The Invisible Man              | 2020 | [Simkl](https://simkl.com/movies/999270/the-invisible-man) · [IMDb](https://www.imdb.com/title/tt1051906/) · [Letterboxd](https://letterboxd.com/film/the-invisible-man-2020/) · [TMDb](https://www.themoviedb.org/movie/570670-the-invisible-man) |
+| Renfield                       | 2023 | [Simkl](https://simkl.com/movies/1211372/renfield) · [IMDb](https://www.imdb.com/title/tt11358390/) · [Letterboxd](https://letterboxd.com/film/renfield/) · [TMDb](https://www.themoviedb.org/movie/649609-renfield) |
+| The Last Voyage of the Demeter | 2023 | [Simkl](https://simkl.com/movies/1179232/the-last-voyage-of-the-demeter) · [IMDb](https://www.imdb.com/title/tt1001520/) · [Letterboxd](https://letterboxd.com/film/the-last-voyage-of-the-demeter/) · [TMDb](https://www.themoviedb.org/movie/635910-the-last-voyage-of-the-demeter) |
+| Abigail                        | 2024 | [Simkl](https://simkl.com/movies/2140039/abigail) · [IMDb](https://www.imdb.com/title/tt27489557/) · [Letterboxd](https://letterboxd.com/film/abigail-2024/) · [TMDb](https://www.themoviedb.org/movie/1111873-abigail) |
+| Wolf Man                       | 2025 | [Simkl](https://simkl.com/movies/1359326/wolf-man) · [IMDb](https://www.imdb.com/title/tt4216984/) · [Letterboxd](https://letterboxd.com/film/wolf-man-2025/) · [TMDb](https://www.themoviedb.org/movie/710295-wolf-man) |
 
 **7 movies total.** 
 
