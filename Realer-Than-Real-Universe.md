@@ -1,3 +1,5 @@
+> **Also available:** the inner layer of Tarantino's universe - [Movie Movie Universe](Movie-Movie-Universe), the fictional movies-within-movies (Kill Bill, From Dusk Till Dawn, Natural Born Killers) that these characters watch at the cinema.
+
 A movie-level watch order for Quentin Tarantino's Realer Than Real Universe, the heightened version of the real world where his crime and period movies all take place.
 
 Tarantino has long said his movies share two connected realities. The Realer Than Real Universe is the grounded one: a more violent, pop-culture-soaked mirror of our world where his own characters live. Inside it sits a second, nested reality, the Movie Movie Universe, which is what those characters watch at the cinema (Kill Bill, From Dusk Till Dawn). This list gathers only the Realer Than Real movies and weaves them into one continuous order.
@@ -6,7 +8,7 @@ Tarantino has long said his movies share two connected realities. The Realer Tha
 
 | Movie                         | Year | Links |
 
-| ----------------------------- | ---: | ----- |
+| ----------------------------- | --- | ----- |
 
 | Reservoir Dogs                | 1992 | [Simkl](https://simkl.com/movies/53816/reservoir-dogs) · [IMDb](https://www.imdb.com/title/tt0105236/) · [Letterboxd](https://letterboxd.com/film/reservoir-dogs/) · [TMDb](https://www.themoviedb.org/movie/500) |
 
@@ -26,7 +28,7 @@ Tarantino has long said his movies share two connected realities. The Realer Tha
 
 **8 movies total.**
 
-**Excluded:** the Movie Movie Universe movies that exist as movies *within* this world, Kill Bill Vol. 1 & 2 and From Dusk Till Dawn, plus Natural Born Killers. Jackie Brown is left out too: Tarantino places it in its own Elmore Leonard reality, shared with Out of Sight rather than with this universe.
+**Excluded:** the [Movie Movie Universe](Movie-Movie-Universe) movies that exist as movies *within* this world, Kill Bill Vol. 1 & 2 and From Dusk Till Dawn, plus Natural Born Killers. Jackie Brown is left out too: Tarantino places it in its own Elmore Leonard reality, shared with Out of Sight rather than with this universe.
 
 ## Ordering
 
