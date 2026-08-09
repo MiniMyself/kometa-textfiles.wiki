@@ -7,15 +7,10 @@ Tarantino describes his work as two nested realities. The grounded one, the Real
 ## Films included
 
 | Film                 | Year | Links |
-
 | -------------------- | --- | ----- |
-
 | Natural Born Killers | 1994 | [Simkl](https://simkl.com/movies/477610/natural-born-killers) · [IMDb](https://www.imdb.com/title/tt0110632/) · [Letterboxd](https://letterboxd.com/film/natural-born-killers/) · [TMDb](https://www.themoviedb.org/movie/241) |
-
 | From Dusk Till Dawn  | 1996 | [Simkl](https://simkl.com/movies/54216/from-dusk-till-dawn) · [IMDb](https://www.imdb.com/title/tt0116367/) · [Letterboxd](https://letterboxd.com/film/from-dusk-till-dawn/) · [TMDb](https://www.themoviedb.org/movie/755) |
-
 | Kill Bill: Vol. 1    | 2003 | [Simkl](https://simkl.com/movies/473822/kill-bill-vol-1) · [IMDb](https://www.imdb.com/title/tt0266697/) · [Letterboxd](https://letterboxd.com/film/kill-bill-vol-1/) · [TMDb](https://www.themoviedb.org/movie/24) |
-
 | Kill Bill: Vol. 2    | 2004 | [Simkl](https://simkl.com/movies/53660/kill-bill-vol-2) · [IMDb](https://www.imdb.com/title/tt0378194/) · [Letterboxd](https://letterboxd.com/film/kill-bill-vol-2/) · [TMDb](https://www.themoviedb.org/movie/393) |
 
 **4 films total.** The set is closed: Tarantino has named these movies as the whole of this layer, and he is not expected to add to it.
