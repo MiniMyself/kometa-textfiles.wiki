@@ -9,7 +9,7 @@ Each of these is a movie-level watch order for one franchise or universe. Click 
 | `CloverfieldUniverse.txt` | J.J. Abrams' monster anthology universe | [Cloverfield Universe](Cloverfield-Universe) |
 | `CornettoTrilogy.txt` | Edgar Wright's Blood and Ice Cream comedy trilogy | [Cornetto Trilogy](Cornetto-Trilogy) |
 | `Eastrail177Trilogy.txt` | M. Night Shyamalan's grounded superhero trilogy | [Eastrail 177 Trilogy](Eastrail-177-Trilogy) |
-| `MiddleEarth.txt` | Peter Jackson's Tolkien saga, in story order | [Middle-Earth](Middle-Earth) |
+| `MiddleEarth.txt` | Peter Jackson's Tolkien saga, in story order | [Middle-earth](Middle‐earth) |
 | `MovieMovieUniverse.txt` | Quentin Tarantino's fictional films-within-films | [Movie Movie Universe](Movie-Movie-Universe) |
 | `RealerThanRealUniverse.txt` | Quentin Tarantino's Realer Than Real Universe | [Realer Than Real Universe](Realer-Than-Real-Universe) |
 | `UniversalClassicMonsters.txt` | Universal Monsters classic-era originals (1913–1956)   | [Universal Classic Monsters](Universal-Classic-Monsters) |
