@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 
 ```yaml
 collections:
-  Middle-Earth:
+  Middle-earth:
     text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/MiddleEarth.txt
     collection_order: custom
     collection_mode: hide
