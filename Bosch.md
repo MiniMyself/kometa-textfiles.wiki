@@ -12,6 +12,8 @@ Bosch began in 2015 as one of Amazon's first original dramas, adapting Michael C
 
 **108 episodes total.** *Ballard* is ongoing, so this list still grows.
 
+**On the horizon (not yet in the list):** *Ballard* season 2 is filming and expected in late 2026 or early 2027. A prequel, *Bosch: Start of Watch*, is also in development with Cameron Monaghan as a young Harry Bosch in 1991 Los Angeles. Neither has aired, so neither appears in the file yet.
+
 ## Ordering
 
 Ordered by actual air date and time per [TVmaze](https://www.tvmaze.com), with airtimes verified per episode.

@@ -10,11 +10,11 @@ AMC's zombie franchise began with *The Walking Dead* in 2010 and has since spraw
 | Fear the Walking Dead | 113 | 1–8 | 2015–2023 | [Simkl](https://simkl.com/tv/462336/fear-the-walking-dead) · [IMDb](https://www.imdb.com/title/tt3743822/) · [TVDb](https://thetvdb.com/dereferrer/series/290853) · [TMDb](https://www.themoviedb.org/tv/62286) |
 | The Walking Dead: World Beyond | 20 | 1–2 | 2020–2021 | [Simkl](https://simkl.com/tv/1214384/the-walking-dead-world-beyond) · [IMDb](https://www.imdb.com/title/tt10148174/) · [TVDb](https://thetvdb.com/dereferrer/series/372787) · [TMDb](https://www.themoviedb.org/tv/94305) |
 | Tales of the Walking Dead | 6 | 1 | 2022 | [Simkl](https://simkl.com/tv/1751284/tales-of-the-walking-dead) · [IMDb](https://www.imdb.com/title/tt15669534/) · [TVDb](https://thetvdb.com/dereferrer/series/411314) · [TMDb](https://www.themoviedb.org/tv/136248) |
-| The Walking Dead: Dead City | 14 | 1–2 | 2023– | [Simkl](https://simkl.com/tv/1863697/the-walking-dead-dead-city) · [IMDb](https://www.imdb.com/title/tt18546730/) · [TVDb](https://thetvdb.com/dereferrer/series/417549) · [TMDb](https://www.themoviedb.org/tv/194583) |
+| The Walking Dead: Dead City | 22 | 1–3 | 2023– | [Simkl](https://simkl.com/tv/1863697/the-walking-dead-dead-city) · [IMDb](https://www.imdb.com/title/tt18546730/) · [TVDb](https://thetvdb.com/dereferrer/series/417549) · [TMDb](https://www.themoviedb.org/tv/194583) |
 | The Walking Dead: Daryl Dixon | 19 | 1–3 | 2023– | [Simkl](https://simkl.com/tv/2040665/the-walking-dead-daryl-dixon) · [IMDb](https://www.imdb.com/title/tt13062500/) · [TVDb](https://thetvdb.com/dereferrer/series/427464) · [TMDb](https://www.themoviedb.org/tv/211684) |
 | The Walking Dead: The Ones Who Live | 6 | 1 | 2024 | [Simkl](https://simkl.com/tv/2035323/the-walking-dead-the-ones-who-live) · [IMDb](https://www.imdb.com/title/tt9859436/) · [TVDb](https://thetvdb.com/dereferrer/series/427202) · [TMDb](https://www.themoviedb.org/tv/206586) |
 
-**355 episodes total.** *Dead City* and *Daryl Dixon* are still running, so this list grows.
+**363 episodes total.** *Dead City* and *Daryl Dixon* are still running, so this list grows.
 
 **Excluded:** the eight webisode mini-series and all specials.
 

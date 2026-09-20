@@ -11,7 +11,7 @@ Power began in 2014 as the story of James "Ghost" St. Patrick and grew into a fo
 | Power Book III: Raising Kanan | 48 | 1–5 | 2021–2026 | [Simkl](https://simkl.com/tv/1263590/power-book-iii-raising-kanan) · [IMDb](https://www.imdb.com/title/tt11761176/) · [TVDb](https://thetvdb.com/dereferrer/series/377332) · [TMDb](https://www.themoviedb.org/tv/124394) |
 | Power Book IV: Force | 30 | 1–3 | 2022–2026 | [Simkl](https://simkl.com/tv/1268324/power-book-iv-force) · [IMDb](https://www.imdb.com/title/tt11761194/) · [TVDb](https://thetvdb.com/dereferrer/series/377593) · [TMDb](https://www.themoviedb.org/tv/119845) |
 
-**181 episodes total.** *Power Book III: Raising Kanan* is airing its fifth and **final** season. The Power universe is not finished, though. Two further series are in the works and will be added here once they begin airing:
+**181 episodes total.** The list is complete for every existing series. The Power universe is not finished, though. Two further series are in the works and will be added here once they begin airing:
 - **Power: Origins** - a prequel, following young Ghost, Tommy, and Kanan on the streets of 1990s–2000s New York before the events of the original *Power*. Targeting a late-2026 premiere.
 - **Power: Legacy** - with Joseph Sikora and Michael Rainey Jr. reprising Tommy Egan and Tariq St. Patrick. Expected in 2027.
 
