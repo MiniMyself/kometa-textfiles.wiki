@@ -14,11 +14,11 @@ Kometa's `text_file` builder finally offered a clean, quick way to define these 
 
 No. Kometa fetches them over HTTPS every run. Put the raw URL in `text_file:` and you're done. See [Getting Started](Getting-Started).
 
-### Episodes or movies are missing from my collection
+### Episodes or movies are missing from my collection/playlist
 
 Expected, if you don't own them. Kometa can only add what exists in your Plex library; anything else is skipped silently. The items you *do* have will still be in the right order.
 
-If something you definitely own is missing, it's more likely a matching problem. Check that Plex has matched it to the correct entry, since episode collections are built on TVDb IDs and movie collections on TMDb IDs.
+If something you definitely own is missing, it's more likely a matching problem. Check that Plex has matched it to the correct entry.
 
 ### The collection is in the wrong order
 
@@ -32,10 +32,10 @@ Check that your collection (or template) sets `collection_order: custom`. Withou
 
 Work through these in order:
 
-- Is the collection file listed under `collection_files:` in `config.yml` for the right library?
-- Is it the right library type: a **Show** library for episode collections, a **Movie** library for movie collections?
+- Is the file listed under `collection_files:` (for movie/episode collections) or `playlist_files:` (for dedicated playlists) in `config.yml` for the right library?
+- Is it the right library type: a **Show** library for episode collections, a **Movie** library for movie collections, or both libraries connected for dedicated playlists?
 - Is the raw URL correct? It should start with `https://raw.githubusercontent.com/...`, not `https://github.com/...`. The second one returns a web page, not the file.
-- Do the Kometa logs mention the collection? They will usually name the problem directly.
+- Do the Kometa logs mention the collection or playlist? They will usually name the problem directly.
 
 ### How do I get updates?
 

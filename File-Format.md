@@ -20,6 +20,16 @@ tmdb:500  # Reservoir Dogs (1992)
 tmdb:680  # Pulp Fiction (1994)
 ```
 
+A **mixed playlist** looks like this:
+
+```
+# Last updated: 2026-09-26
+# Scope: Marvel Cinematic Universe
+# Ordered chronologically per the MCU timeline
+tmdb:1726 # Iron Man (2008)
+tvdb_episode:361153_1_1 # Agent Carter S01E01 - Now Is Not the End
+```
+
 ## The header
 
 The first two or three lines of every file are comments:
@@ -27,7 +37,7 @@ The first two or three lines of every file are comments:
 | Header line | Meaning |
 | ----------- | ------- |
 | `# Last updated:` | The date the list was last revised |
-| `# Scope:` | Exactly which shows or movies are in the list, and anything deliberately excluded |
+| `# Scope:` | Exactly which shows and/or movies are in the list, and anything deliberately excluded |
 | `# Based on…` / `# Ordered by…` | Where the ordering came from (a community watch order, or air/release date per TVmaze or TMDb) |
 
 If you only read one line of a file, read the `# Scope:` line. It tells you what you're actually getting.

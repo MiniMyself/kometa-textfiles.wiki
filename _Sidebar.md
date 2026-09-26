@@ -7,9 +7,10 @@
 - [Contributing](Contributing)
 
 **Episode Collections**
-
 - [All files](Episode-Collections)
 
 **Movie Collections**
-
 - [All files](Movie-Collections)
+
+**Mixed Playlists**
+- [All files](Mixed-Playlists)

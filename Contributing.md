@@ -23,6 +23,14 @@ Corrections, missing entries, ordering fixes and brand-new lists are all welcome
 - Add a trailing comment on every line with the movie title and year, so the list stays reviewable
 - One item per line, in viewing order
 
+### Mixed playlists
+
+- Name the file after the franchise or universe (e.g. `MCU.txt`), in the `mixed-playlists/` folder
+- Use TMDb IDs for movies (`tmdb:`) and TVDb IDs for episodes (`tvdb_episode:`), mixed in the same file
+- Start the file with the standard header comments: `# Last updated:`, `# Scope:`, and the ordering source
+- Add a trailing comment on every line with the movie title/year or show, season/episode and title, so the list stays reviewable
+- One item per line, in viewing order
+
 See [File Format](File-Format) for the syntax, and any existing file for a working example.
 
 ## A note on ordering disputes
