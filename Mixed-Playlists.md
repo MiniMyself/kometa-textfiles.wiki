@@ -6,6 +6,6 @@ Each of these is a mixed watch order for one franchise or universe. Click throug
 
 | File | Universe / franchise | Page |
 | ---- | -------------------- | ---- |
-| `Example.txt` | Example universe | [Example Universe](Example-Universe) |
+| `AlienTimeline.txt` | Alien movies and Alien: Earth episodes in timeline order | [Alien Timeline](Alien-Timeline) |
 
 All of them share the same structure. See [File Format](File-Format).

@@ -14,7 +14,6 @@ Documentation for the `.txt` collection and playlist lists in [this repository](
 - **[Movie Collections](Movie-Collections)** - watch orders for movie franchises and shared universes.
 - **[Mixed Playlists](Mixed-Playlists)** - watch orders for franchises that mix movies and episodes, built as a single ordered playlist.
 
-
 Each index lists every file with its raw URL and a link to a page covering what it includes and how it's ordered.
 
 ## Helping out
