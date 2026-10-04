@@ -31,6 +31,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -40,6 +41,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Every Yellowstone-universe TV episode in broadcast order across all seven series"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Yellowstone Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/YellowstoneUniverse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Every Yellowstone-universe TV episode in broadcast order across all seven series"
 ```
 

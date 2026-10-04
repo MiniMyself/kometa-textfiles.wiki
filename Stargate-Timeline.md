@@ -39,6 +39,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -48,6 +49,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Curated chronological watch order of the Stargate franchise"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Stargate Timeline:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/StargateTimeline.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Curated chronological watch order of the Stargate franchise"
 ```
 

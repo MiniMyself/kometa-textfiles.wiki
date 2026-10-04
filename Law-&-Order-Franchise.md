@@ -48,6 +48,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -57,6 +58,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Every Law & Order series in air-date watch order"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Law & Order Franchise:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/LawOrderFranchise.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Every Law & Order series in air-date watch order"
 ```
 

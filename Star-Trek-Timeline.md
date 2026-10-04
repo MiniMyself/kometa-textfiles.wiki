@@ -52,6 +52,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -61,6 +62,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Every Star Trek TV episode in in-universe chronological watch order"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Star Trek Timeline:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/StarTrekTimeline.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Every Star Trek TV episode in in-universe chronological watch order"
 ```
 

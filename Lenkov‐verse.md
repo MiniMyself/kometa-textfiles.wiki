@@ -38,6 +38,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -47,6 +48,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological viewing order of the three Lenkov-verse CBS reboots"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Lenkov-verse:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Lenkov-verse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Chronological viewing order of the three Lenkov-verse CBS reboots"
 ```
 

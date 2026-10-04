@@ -41,6 +41,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -50,6 +51,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological viewing order of The X-Files Universe"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  The X-Files Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/TheXFilesUniverse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Chronological viewing order of The X-Files Universe"
 ```
 

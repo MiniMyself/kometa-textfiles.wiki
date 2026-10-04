@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -36,8 +37,19 @@ collections:
     summary: "Release-order viewing of the Cloverfield anthology movies"
 ```
 
-> If you're adding several of these lists, a shared template saves repeating those settings. See [Getting Started](Getting-Started).
->
-> Movies you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
+### As a playlist
+
+```yaml
+playlists:
+  Cloverfield Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/CloverfieldUniverse.txt
+    libraries: TV Shows
+    sync mode: sync
+    summary: "Release-order viewing of the Cloverfield anthology movies"
+```
+
+If you're adding several of these lists, a shared template saves repeating those settings. See [Getting Started](Getting-Started).
+
+Movies you don't own are skipped, so a partial library still produces a correctly ordered (if shorter) collection.
 
 [View the file](https://github.com/MiniMyself/kometa-textfiles/blob/main/movie-collections/CloverfieldUniverse.txt)

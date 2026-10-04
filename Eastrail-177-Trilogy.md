@@ -32,6 +32,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -40,6 +41,17 @@ collections:
     collection_order: custom
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological viewing order of M. Night Shyamalan's Eastrail 177 Trilogy"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Eastrail 177 Trilogy:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/Eastrail177Trilogy.txt
+    libraries: Movies
+    sync mode: sync
     summary: "Chronological viewing order of M. Night Shyamalan's Eastrail 177 Trilogy"
 ```
 

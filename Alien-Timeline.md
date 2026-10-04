@@ -39,6 +39,10 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mi
 ```
 
 ## Example
+### As a collection
+Not available. This list mixes movies and episodes, so it can only be built as a playlist.
+
+### As a playlist
 
 ```yaml
 playlists:

@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -33,6 +34,17 @@ collections:
     collection_order: custom
     collection_mode: hide
     sync_mode: sync
+    summary: "The Three Flavours Cornetto Trilogy by Edgar Wright, in release order"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Cornetto Trilogy:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/CornettoTrilogy.txt
+    libraries: Movies
+    sync mode: sync
     summary: "The Three Flavours Cornetto Trilogy by Edgar Wright, in release order"
 ```
 

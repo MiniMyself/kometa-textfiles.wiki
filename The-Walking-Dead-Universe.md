@@ -47,6 +47,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -56,6 +57,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological viewing order of all Walking Dead TV shows"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  The Walking Dead Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/TheWalkingDeadUniverse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Chronological viewing order of all Walking Dead TV shows"
 ```
 

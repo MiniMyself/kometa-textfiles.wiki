@@ -39,6 +39,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -47,6 +48,17 @@ collections:
     collection_order: custom
     collection_mode: hide
     sync_mode: sync
+    summary: "Tarantino's Movie Movie Universe, the films-within-films, in release order"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Movie Movie Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/MovieMovieUniverse.txt
+    libraries: Movies
+    sync mode: sync
     summary: "Tarantino's Movie Movie Universe, the films-within-films, in release order"
 ```
 

@@ -36,6 +36,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -45,6 +46,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Air-date viewing order of Anne Rice's Immortal Universe"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Anne Rice's Immortal Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/AnneRicesImmortalUniverse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Air-date viewing order of Anne Rice's Immortal Universe"
 ```
 

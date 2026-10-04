@@ -45,6 +45,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -54,6 +55,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Broadcast-order viewing of the modern Whoniverse / NuWhoniverse"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  NuWhoniverse:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/NuWhoniverse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Broadcast-order viewing of the modern Whoniverse / NuWhoniverse"
 ```
 

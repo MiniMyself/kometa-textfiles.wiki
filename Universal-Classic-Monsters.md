@@ -73,6 +73,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -81,6 +82,17 @@ collections:
     collection_order: custom
     collection_mode: hide
     sync_mode: sync
+    summary: "Release-order viewing of the classic Universal Monsters films (1913-1956)"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Universal Classic Monsters:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/UniversalClassicMonsters.txt
+    libraries: Movies
+    sync mode: sync
     summary: "Release-order viewing of the classic Universal Monsters films (1913-1956)"
 ```
 

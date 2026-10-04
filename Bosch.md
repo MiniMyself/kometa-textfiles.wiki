@@ -27,6 +27,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -36,6 +37,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Complete viewing order of the Bosch universe"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Bosch:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/Bosch.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Complete viewing order of the Bosch universe"
 ```
 

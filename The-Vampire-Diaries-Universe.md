@@ -37,6 +37,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -46,6 +47,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological viewing order of all The Vampire Diaries Universe TV shows"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  The Vampire Diaries Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/TheVampireDiariesUniverse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Chronological viewing order of all The Vampire Diaries Universe TV shows"
 ```
 

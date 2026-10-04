@@ -35,6 +35,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -43,6 +44,17 @@ collections:
     collection_order: custom
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological (in-story) viewing order of Peter Jackson's Middle-earth movies"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Middle-earth:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/MiddleEarth.txt
+    libraries: Movies
+    sync mode: sync
     summary: "Chronological (in-story) viewing order of Peter Jackson's Middle-earth movies"
 ```
 

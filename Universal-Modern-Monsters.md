@@ -40,6 +40,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/mo
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -48,6 +49,17 @@ collections:
     collection_order: custom
     collection_mode: hide
     sync_mode: sync
+    summary: "Release-order viewing of Universal's modern monster reimaginings (2014-2025)"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Universal Modern Monsters:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/movie-collections/UniversalModernMonsters.txt
+    libraries: Movies
+    sync mode: sync
     summary: "Release-order viewing of Universal's modern monster reimaginings (2014-2025)"
 ```
 

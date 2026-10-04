@@ -39,6 +39,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -48,6 +49,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological viewing order of all CSI TV shows"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  CSIVerse:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/CSIVerse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Chronological viewing order of all CSI TV shows"
 ```
 

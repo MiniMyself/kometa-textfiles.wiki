@@ -39,6 +39,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -48,6 +49,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Broadcast (air-date) order of the full Game of Thrones TV universe"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Game of Thrones Universe:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/GameOfThronesUniverse.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Broadcast (air-date) order of the full Game of Thrones TV universe"
 ```
 

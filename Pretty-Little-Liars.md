@@ -36,6 +36,7 @@ https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/ep
 ```
 
 ## Example
+### As a collection
 
 ```yaml
 collections:
@@ -45,6 +46,17 @@ collections:
     builder_level: episode
     collection_mode: hide
     sync_mode: sync
+    summary: "Chronological viewing order of the entire Pretty Little Liars franchise"
+```
+
+### As a playlist
+
+```yaml
+playlists:
+  Pretty Little Liars:
+    text_file: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/episode-collections/PrettyLittleLiars.txt
+    libraries: TV Shows
+    sync mode: sync
     summary: "Chronological viewing order of the entire Pretty Little Liars franchise"
 ```
 
