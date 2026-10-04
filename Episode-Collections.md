@@ -1,4 +1,6 @@
 Every episode collection file in the repository, what it's for, and how to reference it.
+> [!NOTE]
+> Any file below can also be used as a playlist. See each page's Example section.
 
 ## The collection lists
 
