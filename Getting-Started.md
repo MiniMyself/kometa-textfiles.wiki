@@ -1,3 +1,6 @@
+> [!TIP]
+> Want every list? The **[Big List](Big-List)** sets up every collection and playlist in this repo with one file. This page is for picking individual lists and customising the settings.
+
 ## Requirements
 
 - A working [Kometa](https://kometa.wiki) installation

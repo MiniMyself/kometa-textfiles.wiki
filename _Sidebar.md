@@ -1,6 +1,7 @@
 ### Kometa Text Files
 
 - [Home](Home)
+- [Big List](Big-List)
 - [Getting Started](Getting-Started)
 - [File Format](File-Format)
 - [FAQ & Troubleshooting](FAQ-&-Troubleshooting)

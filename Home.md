@@ -4,6 +4,7 @@ Documentation for the `.txt` collection and playlist lists in [this repository](
 
 ## Setting it up
 
+- **[Big List](Big-List)** - the quickest setup: one file that gives you every collection and playlist in this repo
 - **[Getting Started](Getting-Started)** - requirements, `config.yml`, the collection file, and the template explained setting by setting
 - **[File Format](File-Format)** - what each line in a `.txt` file means
 - **[FAQ & Troubleshooting](FAQ-&-Troubleshooting)** - missing entries, wrong order, nothing showing up at all

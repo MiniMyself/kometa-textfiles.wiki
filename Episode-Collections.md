@@ -2,6 +2,9 @@ Every episode collection file in the repository, what it's for, and how to refer
 > [!NOTE]
 > Any file below can also be used as a playlist. See each page's Example section.
 
+> [!TIP]
+> Want all of them? The **[Big List](Big-List)** sets up every list on this page with one file.
+
 ## The collection lists
 
 Each of these is an episode-level watch order for one franchise or universe. Click through for the shows covered, the ordering method, and the exact raw URL.
