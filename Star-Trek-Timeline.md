@@ -1,4 +1,4 @@
-> **Also available:** [Star Trek](Star-Trek) - the same franchise, in release and broadcast order instead of in-universe order.
+> **Also available:** [Star Trek](Star-Trek) - the same franchise, films included, in release and broadcast order instead of in-universe order.
 
 A mixed movie-and-episode watch order for the entire *Star Trek* franchise, every film and every series arranged in in-universe chronological order rather than by release date.
 
