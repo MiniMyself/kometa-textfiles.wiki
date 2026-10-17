@@ -38,6 +38,10 @@ See [File Format](File-Format) for the syntax, and any existing file for a worki
 Crossover-heavy franchises have no single "official" order, and reasonable people place entries differently. If you're proposing a re-order, say **why**.
 A link to the source you're following is far more persuasive than a bare list, and it can be recorded in the file's header for whoever comes next.
 
+## How changes get made
+
+Many of the lists, wiki pages and commits in this project are made with [Claude](https://claude.ai), Anthropic's AI assistant, which pushes changes directly under the maintainer's direction. Issues and pull requests from anyone are still the way to suggest a change, and they are reviewed the same way.
+
 ## Credits
 
 - [Kometa](https://kometa.wiki) the tool that makes this possible
