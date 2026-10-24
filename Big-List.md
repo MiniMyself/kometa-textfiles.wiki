@@ -77,6 +77,30 @@ playlist_files:
 
 ---
 
+## Big List Playlist
+
+The **Big List Playlist** builds every list in this repo as a **playlist** instead of a collection. Plex plays a playlist straight through and remembers where you are. You can use it alongside the Big List or instead of it, because collections and playlists don't conflict.
+
+There are two versions here as well. **Pick one**, not both:
+
+| File | Use it if you want |
+|---|---|
+| `Big-List-Playlist.yml` | Air-date / release order for every franchise |
+| `Big-List-Playlist-Timeline.yml` | In-universe chronological order, with the same timeline swaps as `Big-List-Timeline.yml` |
+
+Everything in this file is a playlist, so it goes under `playlist_files:` only. Don't add it to a library's `collection_files:`:
+
+```yaml
+playlist_files:
+  - url: https://raw.githubusercontent.com/MiniMyself/kometa-textfiles/refs/heads/main/Big-List-Playlist.yml
+```
+
+For the timeline version, use `Big-List-Playlist-Timeline.yml` in that line instead.
+
+Each list uses the playlist example from its own page. Episode lists use the `TV Shows` library, movie lists use `Movies`, and the mixed playlists use both. The same library-name note from above applies here. If your libraries are named differently, download the file, change the `libraries:` line in the **Episode Playlist**, **Movie Playlist** and **Mixed Playlist** templates, and reference it with `file: config/Big-List-Playlist.yml`.
+
+---
+
 ## Picking and choosing
 
 The Big Lists are all-or-nothing. If you only want some of the lists, follow [Getting Started](Getting-Started) and add only the lists you want to your own files.
