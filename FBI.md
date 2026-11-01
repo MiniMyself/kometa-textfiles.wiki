@@ -6,12 +6,12 @@ An episode-level watch order for Dick Wolf's FBI franchise, with all four series
 
 | Show               | Episodes | Seasons | Years     | Links                                                                                                                                                                                                          |
 | ------------------ | -------: | ------- | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| FBI                |      161 | 1–9     | 2018–     | [Simkl](https://simkl.com/tv/857498/fbi) · [IMDb](https://www.imdb.com/title/tt7491982/) · [TVDb](https://thetvdb.com/dereferrer/series/350071) · [TMDb](https://www.themoviedb.org/tv/80748)                  |
+| FBI                |      162 | 1–9     | 2018–     | [Simkl](https://simkl.com/tv/857498/fbi) · [IMDb](https://www.imdb.com/title/tt7491982/) · [TVDb](https://thetvdb.com/dereferrer/series/350071) · [TMDb](https://www.themoviedb.org/tv/80748)                  |
 | FBI: Most Wanted   |      108 | 1–6     | 2020–2025 | [Simkl](https://simkl.com/tv/1095112/fbi-most-wanted) · [IMDb](https://www.imdb.com/title/tt9742936/) · [TVDb](https://thetvdb.com/dereferrer/series/364088) · [TMDb](https://www.themoviedb.org/tv/94372)     |
 | FBI: International |       78 | 1–4     | 2021–2025 | [Simkl](https://simkl.com/tv/1577680/fbi-international) · [IMDb](https://www.imdb.com/title/tt14449470/) · [TVDb](https://thetvdb.com/dereferrer/series/399863) · [TMDb](https://www.themoviedb.org/tv/121658) |
-| CIA                |       16 | 1–2     | 2026–     | [Simkl](https://simkl.com/tv/2762765/cia) · [IMDb](https://www.imdb.com/title/tt35515227/) · [TVDb](https://thetvdb.com/dereferrer/series/462856) · [TMDb](https://www.themoviedb.org/tv/289560)               |
+| CIA                |       17 | 1–2     | 2026–     | [Simkl](https://simkl.com/tv/2762765/cia) · [IMDb](https://www.imdb.com/title/tt35515227/) · [TVDb](https://thetvdb.com/dereferrer/series/462856) · [TMDb](https://www.themoviedb.org/tv/289560)               |
 
-**363 episodes total.** *FBI* and *CIA* are still running, so this list will grow.
+**365 episodes total.** *FBI* and *CIA* are still running, so this list will grow.
 
 **Excluded:** shows from the wider Dick Wolf universe, such as the *Law & Order* and *One Chicago* franchises. Each has its own list.
 
