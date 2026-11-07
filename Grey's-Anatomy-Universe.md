@@ -6,11 +6,11 @@ An episode-level watch order for the Grey's Anatomy Universe, with *Grey's Anato
 
 | Show             | Episodes | Seasons | Years     | Links                                                                                                                                                                                                   |
 | ---------------- | -------: | ------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Grey's Anatomy   |      469 | 1–23    | 2005–     | [Simkl](https://simkl.com/tv/3296/greys-anatomy) · [IMDb](https://www.imdb.com/title/tt0413573/) · [TVDb](https://thetvdb.com/dereferrer/series/73762) · [TMDb](https://www.themoviedb.org/tv/1416)     |
+| Grey's Anatomy   |      473 | 1–23    | 2005–     | [Simkl](https://simkl.com/tv/3296/greys-anatomy) · [IMDb](https://www.imdb.com/title/tt0413573/) · [TVDb](https://thetvdb.com/dereferrer/series/73762) · [TMDb](https://www.themoviedb.org/tv/1416)     |
 | Private Practice |      111 | 1–6     | 2007–2013 | [Simkl](https://simkl.com/tv/10427/private-practice) · [IMDb](https://www.imdb.com/title/tt0972412/) · [TVDb](https://thetvdb.com/dereferrer/series/80542) · [TMDb](https://www.themoviedb.org/tv/3172) |
 | Station 19       |      105 | 1–7     | 2018–2024 | [Simkl](https://simkl.com/tv/759468/station-19) · [IMDb](https://www.imdb.com/title/tt7053188/) · [TVDb](https://thetvdb.com/dereferrer/series/341852) · [TMDb](https://www.themoviedb.org/tv/76773)    |
 
-**685 episodes total.** *Grey's Anatomy* is still running, with season 23 on the air, so this list will grow. The file already includes the future episodes TVmaze has announced.
+**689 episodes total.** *Grey's Anatomy* is still running, with season 23 on the air, so this list will grow. The file already includes the future episodes TVmaze has announced.
 
 **Excluded:** the web series (*Seattle Grace: On Call*, *Seattle Grace: Message of Hope* and *Grey's Anatomy: B-Team*) and the recap-clip specials. The *Private Practice* backdoor pilot has no entry of its own, because it aired as *Grey's Anatomy* S03E22 and S03E23, "The Other Side of This Life".
 
