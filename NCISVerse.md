@@ -6,16 +6,16 @@ An episode-level watch order for the entire NCIS franchise, with all eight scrip
 
 | Show              | Episodes | Seasons | Years     | Links                                                                                                                                                                                                           |
 | ----------------- | -------: | ------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| NCIS              |      511 | 1–24    | 2003–     | [Simkl](https://simkl.com/tv/8986/ncis) · [IMDb](https://www.imdb.com/title/tt0364845/) · [TVDb](https://thetvdb.com/dereferrer/series/72108) · [TMDb](https://www.themoviedb.org/tv/4614)                      |
+| NCIS              |      515 | 1–24    | 2003–     | [Simkl](https://simkl.com/tv/8986/ncis) · [IMDb](https://www.imdb.com/title/tt0364845/) · [TVDb](https://thetvdb.com/dereferrer/series/72108) · [TMDb](https://www.themoviedb.org/tv/4614)                      |
 | NCIS: Los Angeles |      323 | 1–14    | 2009–2023 | [Simkl](https://simkl.com/tv/11652/ncis-los-angeles) · [IMDb](https://www.imdb.com/title/tt1378167/) · [TVDb](https://thetvdb.com/dereferrer/series/95441) · [TMDb](https://www.themoviedb.org/tv/17610)        |
 | NCIS: New Orleans |      155 | 1–7     | 2014–2021 | [Simkl](https://simkl.com/tv/50680/ncis-new-orleans) · [IMDb](https://www.imdb.com/title/tt3560084/) · [TVDb](https://thetvdb.com/dereferrer/series/278125) · [TMDb](https://www.themoviedb.org/tv/61387)       |
 | NCIS: Hawaiʻi     |       54 | 1–3     | 2021–2024 | [Simkl](https://simkl.com/tv/1619822/ncis-hawaii) · [IMDb](https://www.imdb.com/title/tt14218674/) · [TVDb](https://thetvdb.com/dereferrer/series/401630) · [TMDb](https://www.themoviedb.org/tv/124271)        |
 | NCIS: Sydney      |       38 | 1–3     | 2023–     | [Simkl](https://simkl.com/tv/1850039/ncis-sydney) · [IMDb](https://www.imdb.com/title/tt18258908/) · [TVDb](https://thetvdb.com/dereferrer/series/416493) · [TMDb](https://www.themoviedb.org/tv/157950)        |
 | NCIS: Origins     |       46 | 1–3     | 2024–     | [Simkl](https://simkl.com/tv/2340869/ncis-origins) · [IMDb](https://www.imdb.com/title/tt30796986/) · [TVDb](https://thetvdb.com/dereferrer/series/444350) · [TMDb](https://www.themoviedb.org/tv/243006)       |
 | NCIS: Tony & Ziva |       10 | 1       | 2025      | [Simkl](https://simkl.com/tv/2390597/ncis-tony-and-ziva) · [IMDb](https://www.imdb.com/title/tt31512256/) · [TVDb](https://thetvdb.com/dereferrer/series/446847) · [TMDb](https://www.themoviedb.org/tv/247732) |
-| NCIS: New York    |        4 | 1       | 2026–     | [Simkl](https://simkl.com/tv/3084737/ncis-new-york) · [IMDb](https://www.imdb.com/title/tt41814550/) · [TVDb](https://thetvdb.com/dereferrer/series/476836) · [TMDb](https://www.themoviedb.org/tv/319800)      |
+| NCIS: New York    |        9 | 1       | 2026–     | [Simkl](https://simkl.com/tv/3084737/ncis-new-york) · [IMDb](https://www.imdb.com/title/tt41814550/) · [TVDb](https://thetvdb.com/dereferrer/series/476836) · [TMDb](https://www.themoviedb.org/tv/319800)      |
 
-**1,141 episodes total.** *NCIS*, *NCIS: Sydney*, *NCIS: Origins* and *NCIS: New York* are still running, so this list will grow.
+**1,150 episodes total.** *NCIS*, *NCIS: Sydney*, *NCIS: Origins* and *NCIS: New York* are still running, so this list will grow.
 
 **Excluded:** *JAG*, the parent show whose two-part backdoor pilot introduced Gibbs, and the recap and clip specials.
 
