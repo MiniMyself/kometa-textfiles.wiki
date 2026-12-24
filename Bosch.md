@@ -8,9 +8,9 @@ An episode-level watch order for the Bosch universe, with Amazon's LAPD detectiv
 | ------------- | -------: | ------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Bosch         |       68 | 1–7     | 2015–2021 | [Simkl](https://simkl.com/tv/47080/bosch) · [IMDb](https://www.imdb.com/title/tt3502248/) · [TVDb](https://thetvdb.com/dereferrer/series/277928) · [TMDb](https://www.themoviedb.org/tv/60585)            |
 | Bosch: Legacy |       30 | 1–3     | 2022–2025 | [Simkl](https://simkl.com/tv/1824767/bosch-legacy) · [IMDb](https://www.imdb.com/title/tt14168162/) · [TVDb](https://thetvdb.com/dereferrer/series/414553) · [TMDb](https://www.themoviedb.org/tv/153657) |
-| Ballard       |       10 | 1       | 2025–     | [Simkl](https://simkl.com/tv/2553233/ballard) · [IMDb](https://www.imdb.com/title/tt26676904/) · [TVDb](https://thetvdb.com/dereferrer/series/453659) · [TMDb](https://www.themoviedb.org/tv/239826)      |
+| Ballard       |       18 | 1–2     | 2025–     | [Simkl](https://simkl.com/tv/2553233/ballard) · [IMDb](https://www.imdb.com/title/tt26676904/) · [TVDb](https://thetvdb.com/dereferrer/series/453659) · [TMDb](https://www.themoviedb.org/tv/239826)      |
 
-**108 episodes total.** *Ballard* is still running, so this list will grow. *Ballard* season 2 and a prequel, *Bosch: Start of Watch*, are on the way. Neither has aired, so neither is in the file yet.
+**116 episodes total.** *Ballard* is still running, so this list will grow. *Ballard* season 2 and a prequel, *Bosch: Start of Watch*, are on the way. Neither has aired, so neither is in the file yet.
 
 **Excluded:** nothing. All three series are in the list in full.
 

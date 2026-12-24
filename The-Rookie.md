@@ -6,10 +6,10 @@ An episode-level watch order for *The Rookie* and its spin-off *The Rookie: Feds
 
 | Show             | Episodes | Seasons | Years     | Links                                                                                                                                                                                                        |
 | ---------------- | -------: | ------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| The Rookie       |      144 | 1–8     | 2018–     | [Simkl](https://simkl.com/tv/865510/the-rookie) · [IMDb](https://www.imdb.com/title/tt7587890/) · [TVDb](https://thetvdb.com/dereferrer/series/350665) · [TMDb](https://www.themoviedb.org/tv/79744)         |
+| The Rookie       |      146 | 1–9     | 2018–     | [Simkl](https://simkl.com/tv/865510/the-rookie) · [IMDb](https://www.imdb.com/title/tt7587890/) · [TVDb](https://thetvdb.com/dereferrer/series/350665) · [TMDb](https://www.themoviedb.org/tv/79744)         |
 | The Rookie: Feds |       22 | 1       | 2022–2023 | [Simkl](https://simkl.com/tv/1913139/the-rookie-feds) · [IMDb](https://www.imdb.com/title/tt18076310/) · [TVDb](https://thetvdb.com/dereferrer/series/420105) · [TMDb](https://www.themoviedb.org/tv/201992) |
 
-**166 episodes total.** *The Rookie* is still running, so this list will grow. *Feds* ended after one season.
+**168 episodes total.** *The Rookie* is still running, so this list will grow. *Feds* ended after one season.
 
 **Excluded:** Specials
 

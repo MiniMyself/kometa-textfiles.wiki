@@ -12,11 +12,11 @@ Taylor Sheridan's *Yellowstone* began in 2018 and has grown into seven series. B
 | 1883                |       10 | 1       | 2021–2022 | [Simkl](https://simkl.com/tv/1540450/1883) · [IMDb](https://www.imdb.com/title/tt13991232/) · [TVDb](https://thetvdb.com/dereferrer/series/396390) · [TMDb](https://www.themoviedb.org/tv/118357)               |
 | 1923                |       15 | 1–2     | 2022–2025 | [Simkl](https://simkl.com/tv/1850037/1923) · [IMDb](https://www.imdb.com/title/tt18335752/) · [TVDb](https://thetvdb.com/dereferrer/series/416491) · [TMDb](https://www.themoviedb.org/tv/157744)               |
 | Lawmen: Bass Reeves |        8 | 1       | 2023      | [Simkl](https://simkl.com/tv/1850059/lawmen-bass-reeves) · [IMDb](https://www.imdb.com/title/tt15399640/) · [TVDb](https://thetvdb.com/dereferrer/series/416503) · [TMDb](https://www.themoviedb.org/tv/157732) |
-| Marshals            |       22 | 1–2     | 2026–     | [Simkl](https://simkl.com/tv/2775989/marshals) · [IMDb](https://www.imdb.com/title/tt36849871/) · [TVDb](https://thetvdb.com/dereferrer/series/463433) · [TMDb](https://www.themoviedb.org/tv/290856)           |
+| Marshals            |       27 | 1–2     | 2026–     | [Simkl](https://simkl.com/tv/2775989/marshals) · [IMDb](https://www.imdb.com/title/tt36849871/) · [TVDb](https://thetvdb.com/dereferrer/series/463433) · [TMDb](https://www.themoviedb.org/tv/290856)           |
 | The Madison         |        6 | 1       | 2026–     | [Simkl](https://simkl.com/tv/2281113/the-madison) · [IMDb](https://www.imdb.com/title/tt33204276/) · [TVDb](https://thetvdb.com/dereferrer/series/441735) · [TMDb](https://www.themoviedb.org/tv/225891)        |
 | Dutton Ranch        |        9 | 1       | 2026–     | [Simkl](https://simkl.com/tv/2772329/dutton-ranch) · [IMDb](https://www.imdb.com/title/tt34991493/) · [TVDb](https://thetvdb.com/dereferrer/series/463308) · [TMDb](https://www.themoviedb.org/tv/299167)       |
 
-**123 episodes total.** *Marshals*, *The Madison* and *Dutton Ranch* are still running, so this list will grow. The file already includes the scheduled *Marshals* season 2 episodes that TVmaze lists but that have not aired yet.
+**128 episodes total.** *Marshals*, *The Madison* and *Dutton Ranch* are still running, so this list will grow. The file already includes the scheduled *Marshals* season 2 episodes that TVmaze lists but that have not aired yet.
 
 ## Ordering
 

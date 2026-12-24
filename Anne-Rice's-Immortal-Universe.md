@@ -7,10 +7,10 @@ The universe launched in 2022 with *Interview with the Vampire* and now spans th
 | Show                        | Episodes | Seasons | Years | Links                                                                                                                                                                                                                   |
 | --------------------------- | -------: | ------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Interview with the Vampire  |       22 | 1–3     | 2022– | [Simkl](https://simkl.com/tv/1673332/interview-with-the-vampire) · [IMDb](https://www.imdb.com/title/tt3960394/) · [TVDb](https://thetvdb.com/dereferrer/series/405535) · [TMDb](https://www.themoviedb.org/tv/128098)  |
-| Mayfair Witches             |       16 | 1–2     | 2023– | [Simkl](https://simkl.com/tv/1797207/anne-rices-mayfair-witches) · [IMDb](https://www.imdb.com/title/tt15428778/) · [TVDb](https://thetvdb.com/dereferrer/series/413074) · [TMDb](https://www.themoviedb.org/tv/207863) |
+| Mayfair Witches             |       24 | 1–3     | 2023– | [Simkl](https://simkl.com/tv/1797207/anne-rices-mayfair-witches) · [IMDb](https://www.imdb.com/title/tt15428778/) · [TVDb](https://thetvdb.com/dereferrer/series/413074) · [TMDb](https://www.themoviedb.org/tv/207863) |
 | Talamasca: The Secret Order |        6 | 1       | 2025  | [Simkl](https://simkl.com/tv/2145291/talamasca-the-secret-order) · [IMDb](https://www.imdb.com/title/tt32596156/) · [TVDb](https://thetvdb.com/dereferrer/series/433933) · [TMDb](https://www.themoviedb.org/tv/256624) |
 
-**44 episodes total.** Interview with the Vampire and Mayfair Witches are still running, so this list will grow.
+**52 episodes total.** Interview with the Vampire and Mayfair Witches are still running, so this list will grow.
 
 ## Ordering
 

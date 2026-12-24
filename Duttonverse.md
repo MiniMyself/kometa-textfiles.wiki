@@ -11,10 +11,10 @@ Taylor Sheridan's *Yellowstone* began in 2018 and grew into a set of prequels an
 | Yellowstone  |       53 | 1–5     | 2018–2024 | [Simkl](https://simkl.com/tv/756582/yellowstone) · [IMDb](https://www.imdb.com/title/tt4236770/) · [TVDb](https://thetvdb.com/dereferrer/series/341164) · [TMDb](https://www.themoviedb.org/tv/73586)     |
 | 1883         |       10 | 1       | 2021–2022 | [Simkl](https://simkl.com/tv/1540450/1883) · [IMDb](https://www.imdb.com/title/tt13991232/) · [TVDb](https://thetvdb.com/dereferrer/series/396390) · [TMDb](https://www.themoviedb.org/tv/118357)         |
 | 1923         |       15 | 1–2     | 2022–2025 | [Simkl](https://simkl.com/tv/1850037/1923) · [IMDb](https://www.imdb.com/title/tt18335752/) · [TVDb](https://thetvdb.com/dereferrer/series/416491) · [TMDb](https://www.themoviedb.org/tv/157744)         |
-| Marshals     |       22 | 1–2     | 2026–     | [Simkl](https://simkl.com/tv/2775989/marshals) · [IMDb](https://www.imdb.com/title/tt36849871/) · [TVDb](https://thetvdb.com/dereferrer/series/463433) · [TMDb](https://www.themoviedb.org/tv/290856)     |
+| Marshals     |       27 | 1–2     | 2026–     | [Simkl](https://simkl.com/tv/2775989/marshals) · [IMDb](https://www.imdb.com/title/tt36849871/) · [TVDb](https://thetvdb.com/dereferrer/series/463433) · [TMDb](https://www.themoviedb.org/tv/290856)     |
 | Dutton Ranch |        9 | 1       | 2026–     | [Simkl](https://simkl.com/tv/2772329/dutton-ranch) · [IMDb](https://www.imdb.com/title/tt34991493/) · [TVDb](https://thetvdb.com/dereferrer/series/463308) · [TMDb](https://www.themoviedb.org/tv/299167) |
 
-**109 episodes total.** *Marshals* and *Dutton Ranch* are still running, so this list will grow. The file already includes the scheduled *Marshals* season 2 episodes that TVmaze lists but that have not aired yet.
+**114 episodes total.** *Marshals* and *Dutton Ranch* are still running, so this list will grow. The file already includes the scheduled *Marshals* season 2 episodes that TVmaze lists but that have not aired yet.
 
 **Excluded:** *Lawmen: Bass Reeves* (2023) and *The Madison* (2026). Both are set in the same world, but neither is a Dutton-family story. The in-development prequel *1944* is also left out, since it has no episodes yet. The franchise has no specials.
 

@@ -10,9 +10,9 @@ The franchise began in 2011 with *Game of Thrones* and has grown into three seri
 | ------------------------------ | -------: | ------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Game of Thrones                |       73 | 1–8     | 2011–2019 | [Simkl](https://simkl.com/tv/17465/game-of-thrones) · [IMDb](https://www.imdb.com/title/tt0944947/) · [TVDb](https://thetvdb.com/dereferrer/series/121361) · [TMDb](https://www.themoviedb.org/tv/1399)                     |
 | House of the Dragon            |       26 | 1–3     | 2022–     | [Simkl](https://simkl.com/tv/1197910/house-of-the-dragon) · [IMDb](https://www.imdb.com/title/tt11198330/) · [TVDb](https://thetvdb.com/dereferrer/series/371572) · [TMDb](https://www.themoviedb.org/tv/94997)             |
-| A Knight of the Seven Kingdoms |        6 | 1       | 2026–     | [Simkl](https://simkl.com/tv/2140901/a-knight-of-the-seven-kingdoms) · [IMDb](https://www.imdb.com/title/tt27497448/) · [TVDb](https://thetvdb.com/dereferrer/series/433631) · [TMDb](https://www.themoviedb.org/tv/224372) |
+| A Knight of the Seven Kingdoms |        7 | 1–2     | 2026–     | [Simkl](https://simkl.com/tv/2140901/a-knight-of-the-seven-kingdoms) · [IMDb](https://www.imdb.com/title/tt27497448/) · [TVDb](https://thetvdb.com/dereferrer/series/433631) · [TMDb](https://www.themoviedb.org/tv/224372) |
 
-**105 episodes total.** *House of the Dragon* and *A Knight of the Seven Kingdoms* are still running, so this list will grow.
+**106 episodes total.** *House of the Dragon* and *A Knight of the Seven Kingdoms* are still running, so this list will grow.
 
 **Excluded:** Specials
 
