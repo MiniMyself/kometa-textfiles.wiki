@@ -42,7 +42,7 @@ A mixed movie-and-episode watch order for the entire *Star Trek* franchise, ever
 
 ## Ordering
 
-Based on the in-universe viewing order at [startrekviewingguide.com](https://startrekviewingguide.com/lo-fi-print-ready-listing.html) (revision of 2026-10-23).
+Based on the in-universe viewing order at [startrekviewingguide.com](https://startrekviewingguide.com/printable-checklist.html) (revision of 2026-11-18).
 
 Air date and in-universe chronology pull in opposite directions for *Star Trek*, and this playlist chooses chronology. It opens in the 22nd century with *Enterprise*, moves to the 23rd for *Discovery*'s early seasons, *Strange New Worlds*, and the Original Series, then into the 24th century, where *The Next Generation*, *Deep Space Nine*, and *Voyager* are interleaved episode by episode the way their stories actually overlap. It closes far in the future with *Discovery*'s 32nd-century seasons, *Starfleet Academy*, and the *Short Trek* "Calypso". The guide places every film and episode, and this playlist follows it exactly. The six Original Series films follow *The Animated Series* and close out Kirk's era before *TNG* begins. The four *TNG* films are spread through the 24th-century *TNG*/*DS9*/*Voyager* braid. The three Kelvin films sit just before *Picard*, where the Romulan supernova that created their timeline becomes part of the Prime story. The guide is a viewing aid rather than a strict chronology, so in a few places it picks what makes sense to watch over the exact in-universe date.
 
